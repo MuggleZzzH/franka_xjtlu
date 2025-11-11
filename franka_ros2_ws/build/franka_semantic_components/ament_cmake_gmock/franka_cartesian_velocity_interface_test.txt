@@ -1,0 +1,36 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/build/franka_semantic_components':
+ - /home/pnp/franka_ros2_ws/build/franka_semantic_components/franka_cartesian_velocity_interface_test --gtest_output=xml:/home/pnp/franka_ros2_ws/build/franka_semantic_components/test_results/franka_semantic_components/franka_cartesian_velocity_interface_test.gtest.xml
+
+Running main() from gmock_main.cc
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from FrankaCartesianVelocityTest
+[ RUN      ] FrankaCartesianVelocityTest.given_correct_interfaces_set_velocity_with_elbow_command_expect_successful
+[       OK ] FrankaCartesianVelocityTest.given_correct_interfaces_set_velocity_with_elbow_command_expect_successful (0 ms)
+[ RUN      ] FrankaCartesianVelocityTest.given_correct_interfaces_when_get_elbow_command_values_called_expect_successful
+[       OK ] FrankaCartesianVelocityTest.given_correct_interfaces_when_get_elbow_command_values_called_expect_successful (0 ms)
+[ RUN      ] FrankaCartesianVelocityTest.given_elbow_is_not_activated_when_elbow_command_get_value_is_called_expect_throw
+[       OK ] FrankaCartesianVelocityTest.given_elbow_is_not_activated_when_elbow_command_get_value_is_called_expect_throw (0 ms)
+[ RUN      ] FrankaCartesianVelocityTest.given_elbow_and_cartesian_velocity_claimed_when_set_velocity_command_without_elbow_expect_failure
+[ERROR] [1755583212.523516466] [franka_cartesian_velocity_interface]: Elbow command interface must not claimed, if elbow is not commanded.
+[       OK ] FrankaCartesianVelocityTest.given_elbow_and_cartesian_velocity_claimed_when_set_velocity_command_without_elbow_expect_failure (0 ms)
+[ RUN      ] FrankaCartesianVelocityTest.given_only_cartesian_velocity_claimed_without_elbow_when_set_velocity_command_cartesian_vel_expect_successful
+[ERROR] [1755583212.523540442] [franka_cartesian_velocity_interface]: Elbow command interface must be claimed to command elbow.
+[       OK ] FrankaCartesianVelocityTest.given_only_cartesian_velocity_claimed_without_elbow_when_set_velocity_command_cartesian_vel_expect_successful (0 ms)
+[ RUN      ] FrankaCartesianVelocityTest.given_incorrect_command_interfaces_set_velocity_expect_unsuccesful
+[ERROR] [1755583212.523545190] [franka_cartesian_velocity_interface]: Elbow command interface must not claimed, if elbow is not commanded.
+[       OK ] FrankaCartesianVelocityTest.given_incorrect_command_interfaces_set_velocity_expect_unsuccesful (0 ms)
+[ RUN      ] FrankaCartesianVelocityTest.given_correct_interface_when_current_elbow_state_requested_expect_correct
+[       OK ] FrankaCartesianVelocityTest.given_correct_interface_when_current_elbow_state_requested_expect_correct (0 ms)
+[ RUN      ] FrankaCartesianVelocityTest.given_correct_interface_when_current_elbow_state_requested_expect_throw
+[       OK ] FrankaCartesianVelocityTest.given_correct_interface_when_current_elbow_state_requested_expect_throw (0 ms)
+[----------] 8 tests from FrankaCartesianVelocityTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 8 tests.
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/pnp/franka_ros2_ws/build/franka_semantic_components/test_results/franka_semantic_components/franka_cartesian_velocity_interface_test.gtest.xml'
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_semantic_components/test_results/franka_semantic_components/franka_cartesian_velocity_interface_test.gtest.xml'

@@ -1,0 +1,387 @@
+[0.096s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'test']
+[0.096s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='test', build_base='build', install_base='install', merge_install=False, test_result_base=None, retest_until_fail=0, retest_until_pass=0, abort_on_error=False, return_code_on_test_failure=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], ctest_args=None, python_testing=None, pytest_args=None, pytest_with_coverage=False, unittest_args=None, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x77070183e410>, verb_extension=<colcon_core.verb.test.TestVerb object at 0x77070183d4b0>, main=<bound method TestVerb.main of <colcon_core.verb.test.TestVerb object at 0x77070183d4b0>>, mixin_verb=('test',))
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.187s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/pnp/franka_ros2_ws'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_bringup) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_bringup) by extension 'ignore_ament_install'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_bringup) by extensions ['colcon_pkg']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_bringup) by extension 'colcon_pkg'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_bringup) by extensions ['colcon_meta']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_bringup) by extension 'colcon_meta'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_bringup) by extensions ['ros']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_bringup) by extension 'ros'
+[0.196s] DEBUG:colcon.colcon_core.package_identification:Package 'src/franka_bringup' with type 'ros.ament_cmake' and name 'franka_bringup'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_description) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_description) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_description) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_description) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_description) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_description) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_description) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_description) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_description) by extension 'ros'
+[0.197s] DEBUG:colcon.colcon_core.package_identification:Package 'src/franka_description' with type 'ros.ament_cmake' and name 'franka_description'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_example_controllers) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_example_controllers) by extension 'ignore'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_example_controllers) by extension 'ignore_ament_install'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_example_controllers) by extensions ['colcon_pkg']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_example_controllers) by extension 'colcon_pkg'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_example_controllers) by extensions ['colcon_meta']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_example_controllers) by extension 'colcon_meta'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_example_controllers) by extensions ['ros']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_example_controllers) by extension 'ros'
+[0.198s] DEBUG:colcon.colcon_core.package_identification:Package 'src/franka_example_controllers' with type 'ros.ament_cmake' and name 'franka_example_controllers'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_fr3_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_fr3_moveit_config) by extension 'ignore'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_fr3_moveit_config) by extension 'ignore_ament_install'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_fr3_moveit_config) by extensions ['colcon_pkg']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_fr3_moveit_config) by extension 'colcon_pkg'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_fr3_moveit_config) by extensions ['colcon_meta']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_fr3_moveit_config) by extension 'colcon_meta'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_fr3_moveit_config) by extensions ['ros']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_fr3_moveit_config) by extension 'ros'
+[0.198s] DEBUG:colcon.colcon_core.package_identification:Package 'src/franka_fr3_moveit_config' with type 'ros.ament_cmake' and name 'franka_fr3_moveit_config'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extension 'ignore'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extension 'ignore_ament_install'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extensions ['colcon_pkg']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extension 'colcon_pkg'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extensions ['colcon_meta']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extension 'colcon_meta'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extensions ['ros']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extension 'ros'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extensions ['cmake', 'python']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extension 'cmake'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extension 'python'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extensions ['python_setup_py']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo) by extension 'python_setup_py'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_gazebo_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_gazebo_bringup) by extension 'ignore'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_gazebo_bringup) by extension 'ignore_ament_install'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_gazebo_bringup) by extensions ['colcon_pkg']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_gazebo_bringup) by extension 'colcon_pkg'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_gazebo_bringup) by extensions ['colcon_meta']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_gazebo_bringup) by extension 'colcon_meta'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_gazebo_bringup) by extensions ['ros']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_gazebo_bringup) by extension 'ros'
+[0.199s] DEBUG:colcon.colcon_core.package_identification:Package 'src/franka_gazebo/franka_gazebo_bringup' with type 'ros.ament_cmake' and name 'franka_gazebo_bringup'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_ign_ros2_control) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_ign_ros2_control) by extension 'ignore'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_ign_ros2_control) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_ign_ros2_control) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_ign_ros2_control) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_ign_ros2_control) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_ign_ros2_control) by extension 'colcon_meta'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_ign_ros2_control) by extensions ['ros']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gazebo/franka_ign_ros2_control) by extension 'ros'
+[0.203s] DEBUG:colcon.colcon_core.package_identification:Package 'src/franka_gazebo/franka_ign_ros2_control' with type 'ros.ament_cmake' and name 'franka_ign_ros2_control'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gripper) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gripper) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gripper) by extension 'ignore_ament_install'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gripper) by extensions ['colcon_pkg']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gripper) by extension 'colcon_pkg'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gripper) by extensions ['colcon_meta']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gripper) by extension 'colcon_meta'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gripper) by extensions ['ros']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_gripper) by extension 'ros'
+[0.204s] DEBUG:colcon.colcon_core.package_identification:Package 'src/franka_gripper' with type 'ros.ament_cmake' and name 'franka_gripper'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_hardware) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_hardware) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_hardware) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_hardware) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_hardware) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_hardware) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_hardware) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_hardware) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_hardware) by extension 'ros'
+[0.204s] DEBUG:colcon.colcon_core.package_identification:Package 'src/franka_hardware' with type 'ros.ament_cmake' and name 'franka_hardware'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_msgs) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_msgs) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_msgs) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_msgs) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_msgs) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_msgs) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_msgs) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_msgs) by extension 'ros'
+[0.205s] DEBUG:colcon.colcon_core.package_identification:Package 'src/franka_msgs' with type 'ros.ament_cmake' and name 'franka_msgs'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_robot_state_broadcaster) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_robot_state_broadcaster) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_robot_state_broadcaster) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_robot_state_broadcaster) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_robot_state_broadcaster) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_robot_state_broadcaster) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_robot_state_broadcaster) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_robot_state_broadcaster) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_robot_state_broadcaster) by extension 'ros'
+[0.206s] DEBUG:colcon.colcon_core.package_identification:Package 'src/franka_robot_state_broadcaster' with type 'ros.ament_cmake' and name 'franka_robot_state_broadcaster'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_ros2) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_ros2) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_ros2) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_ros2) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_ros2) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_ros2) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_ros2) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_ros2) by extension 'ros'
+[0.207s] DEBUG:colcon.colcon_core.package_identification:Package 'src/franka_ros2' with type 'ros.ament_cmake' and name 'franka_ros2'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_semantic_components) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_semantic_components) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_semantic_components) by extension 'ignore_ament_install'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_semantic_components) by extensions ['colcon_pkg']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_semantic_components) by extension 'colcon_pkg'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_semantic_components) by extensions ['colcon_meta']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_semantic_components) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_semantic_components) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/franka_semantic_components) by extension 'ros'
+[0.208s] DEBUG:colcon.colcon_core.package_identification:Package 'src/franka_semantic_components' with type 'ros.ament_cmake' and name 'franka_semantic_components'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/integration_launch_testing) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/integration_launch_testing) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/integration_launch_testing) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/integration_launch_testing) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/integration_launch_testing) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/integration_launch_testing) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/integration_launch_testing) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/integration_launch_testing) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/integration_launch_testing) by extension 'ros'
+[0.208s] DEBUG:colcon.colcon_core.package_identification:Package 'src/integration_launch_testing' with type 'ros.ament_cmake' and name 'integration_launch_testing'
+[0.208s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.208s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.208s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.208s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.208s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_description' test argument 'ctest_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_description' test argument 'python_testing' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_description' test argument 'pytest_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_description' test argument 'pytest_with_coverage' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_description' test argument 'unittest_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_description' test argument 'retest_until_pass' from command line to '0'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_description' test argument 'retest_until_fail' from command line to '0'
+[0.213s] DEBUG:colcon.colcon_core.verb.test:Testing package 'franka_description' with the following arguments: {'build_base': '/home/pnp/franka_ros2_ws/build/franka_description', 'ctest_args': None, 'install_base': '/home/pnp/franka_ros2_ws/install/franka_description', 'path': '/home/pnp/franka_ros2_ws/src/franka_description', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_msgs' test argument 'ctest_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_msgs' test argument 'python_testing' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_msgs' test argument 'pytest_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_msgs' test argument 'pytest_with_coverage' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_msgs' test argument 'unittest_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_msgs' test argument 'retest_until_pass' from command line to '0'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'franka_msgs' test argument 'retest_until_fail' from command line to '0'
+[0.213s] DEBUG:colcon.colcon_core.verb.test:Testing package 'franka_msgs' with the following arguments: {'build_base': '/home/pnp/franka_ros2_ws/build/franka_msgs', 'ctest_args': None, 'install_base': '/home/pnp/franka_ros2_ws/install/franka_msgs', 'path': '/home/pnp/franka_ros2_ws/src/franka_msgs', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'integration_launch_testing' test argument 'ctest_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'integration_launch_testing' test argument 'python_testing' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'integration_launch_testing' test argument 'pytest_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'integration_launch_testing' test argument 'pytest_with_coverage' from command line to 'False'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'integration_launch_testing' test argument 'unittest_args' from command line to 'None'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'integration_launch_testing' test argument 'retest_until_pass' from command line to '0'
+[0.213s] Level 5:colcon.colcon_core.verb:set package 'integration_launch_testing' test argument 'retest_until_fail' from command line to '0'
+[0.213s] DEBUG:colcon.colcon_core.verb.test:Testing package 'integration_launch_testing' with the following arguments: {'build_base': '/home/pnp/franka_ros2_ws/build/integration_launch_testing', 'ctest_args': None, 'install_base': '/home/pnp/franka_ros2_ws/install/integration_launch_testing', 'path': '/home/pnp/franka_ros2_ws/src/integration_launch_testing', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_gripper' test argument 'ctest_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_gripper' test argument 'python_testing' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_gripper' test argument 'pytest_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_gripper' test argument 'pytest_with_coverage' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_gripper' test argument 'unittest_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_gripper' test argument 'retest_until_pass' from command line to '0'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_gripper' test argument 'retest_until_fail' from command line to '0'
+[0.214s] DEBUG:colcon.colcon_core.verb.test:Testing package 'franka_gripper' with the following arguments: {'build_base': '/home/pnp/franka_ros2_ws/build/franka_gripper', 'ctest_args': None, 'install_base': '/home/pnp/franka_ros2_ws/install/franka_gripper', 'path': '/home/pnp/franka_ros2_ws/src/franka_gripper', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_hardware' test argument 'ctest_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_hardware' test argument 'python_testing' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_hardware' test argument 'pytest_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_hardware' test argument 'pytest_with_coverage' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_hardware' test argument 'unittest_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_hardware' test argument 'retest_until_pass' from command line to '0'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_hardware' test argument 'retest_until_fail' from command line to '0'
+[0.214s] DEBUG:colcon.colcon_core.verb.test:Testing package 'franka_hardware' with the following arguments: {'build_base': '/home/pnp/franka_ros2_ws/build/franka_hardware', 'ctest_args': None, 'install_base': '/home/pnp/franka_ros2_ws/install/franka_hardware', 'path': '/home/pnp/franka_ros2_ws/src/franka_hardware', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_fr3_moveit_config' test argument 'ctest_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_fr3_moveit_config' test argument 'python_testing' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_fr3_moveit_config' test argument 'pytest_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_fr3_moveit_config' test argument 'pytest_with_coverage' from command line to 'False'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_fr3_moveit_config' test argument 'unittest_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_fr3_moveit_config' test argument 'retest_until_pass' from command line to '0'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_fr3_moveit_config' test argument 'retest_until_fail' from command line to '0'
+[0.214s] DEBUG:colcon.colcon_core.verb.test:Testing package 'franka_fr3_moveit_config' with the following arguments: {'build_base': '/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config', 'ctest_args': None, 'install_base': '/home/pnp/franka_ros2_ws/install/franka_fr3_moveit_config', 'path': '/home/pnp/franka_ros2_ws/src/franka_fr3_moveit_config', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_ign_ros2_control' test argument 'ctest_args' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_ign_ros2_control' test argument 'python_testing' from command line to 'None'
+[0.214s] Level 5:colcon.colcon_core.verb:set package 'franka_ign_ros2_control' test argument 'pytest_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_ign_ros2_control' test argument 'pytest_with_coverage' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_ign_ros2_control' test argument 'unittest_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_ign_ros2_control' test argument 'retest_until_pass' from command line to '0'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_ign_ros2_control' test argument 'retest_until_fail' from command line to '0'
+[0.215s] DEBUG:colcon.colcon_core.verb.test:Testing package 'franka_ign_ros2_control' with the following arguments: {'build_base': '/home/pnp/franka_ros2_ws/build/franka_ign_ros2_control', 'ctest_args': None, 'install_base': '/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control', 'path': '/home/pnp/franka_ros2_ws/src/franka_gazebo/franka_ign_ros2_control', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_semantic_components' test argument 'ctest_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_semantic_components' test argument 'python_testing' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_semantic_components' test argument 'pytest_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_semantic_components' test argument 'pytest_with_coverage' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_semantic_components' test argument 'unittest_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_semantic_components' test argument 'retest_until_pass' from command line to '0'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_semantic_components' test argument 'retest_until_fail' from command line to '0'
+[0.215s] DEBUG:colcon.colcon_core.verb.test:Testing package 'franka_semantic_components' with the following arguments: {'build_base': '/home/pnp/franka_ros2_ws/build/franka_semantic_components', 'ctest_args': None, 'install_base': '/home/pnp/franka_ros2_ws/install/franka_semantic_components', 'path': '/home/pnp/franka_ros2_ws/src/franka_semantic_components', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_example_controllers' test argument 'ctest_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_example_controllers' test argument 'python_testing' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_example_controllers' test argument 'pytest_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_example_controllers' test argument 'pytest_with_coverage' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_example_controllers' test argument 'unittest_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_example_controllers' test argument 'retest_until_pass' from command line to '0'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_example_controllers' test argument 'retest_until_fail' from command line to '0'
+[0.215s] DEBUG:colcon.colcon_core.verb.test:Testing package 'franka_example_controllers' with the following arguments: {'build_base': '/home/pnp/franka_ros2_ws/build/franka_example_controllers', 'ctest_args': None, 'install_base': '/home/pnp/franka_ros2_ws/install/franka_example_controllers', 'path': '/home/pnp/franka_ros2_ws/src/franka_example_controllers', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_gazebo_bringup' test argument 'ctest_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_gazebo_bringup' test argument 'python_testing' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_gazebo_bringup' test argument 'pytest_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_gazebo_bringup' test argument 'pytest_with_coverage' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_gazebo_bringup' test argument 'unittest_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_gazebo_bringup' test argument 'retest_until_pass' from command line to '0'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'franka_gazebo_bringup' test argument 'retest_until_fail' from command line to '0'
+[0.215s] DEBUG:colcon.colcon_core.verb.test:Testing package 'franka_gazebo_bringup' with the following arguments: {'build_base': '/home/pnp/franka_ros2_ws/build/franka_gazebo_bringup', 'ctest_args': None, 'install_base': '/home/pnp/franka_ros2_ws/install/franka_gazebo_bringup', 'path': '/home/pnp/franka_ros2_ws/src/franka_gazebo/franka_gazebo_bringup', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_robot_state_broadcaster' test argument 'ctest_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_robot_state_broadcaster' test argument 'python_testing' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_robot_state_broadcaster' test argument 'pytest_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_robot_state_broadcaster' test argument 'pytest_with_coverage' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_robot_state_broadcaster' test argument 'unittest_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_robot_state_broadcaster' test argument 'retest_until_pass' from command line to '0'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_robot_state_broadcaster' test argument 'retest_until_fail' from command line to '0'
+[0.216s] DEBUG:colcon.colcon_core.verb.test:Testing package 'franka_robot_state_broadcaster' with the following arguments: {'build_base': '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster', 'ctest_args': None, 'install_base': '/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster', 'path': '/home/pnp/franka_ros2_ws/src/franka_robot_state_broadcaster', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_bringup' test argument 'ctest_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_bringup' test argument 'python_testing' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_bringup' test argument 'pytest_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_bringup' test argument 'pytest_with_coverage' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_bringup' test argument 'unittest_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_bringup' test argument 'retest_until_pass' from command line to '0'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_bringup' test argument 'retest_until_fail' from command line to '0'
+[0.216s] DEBUG:colcon.colcon_core.verb.test:Testing package 'franka_bringup' with the following arguments: {'build_base': '/home/pnp/franka_ros2_ws/build/franka_bringup', 'ctest_args': None, 'install_base': '/home/pnp/franka_ros2_ws/install/franka_bringup', 'path': '/home/pnp/franka_ros2_ws/src/franka_bringup', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_ros2' test argument 'ctest_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_ros2' test argument 'python_testing' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_ros2' test argument 'pytest_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_ros2' test argument 'pytest_with_coverage' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_ros2' test argument 'unittest_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_ros2' test argument 'retest_until_pass' from command line to '0'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'franka_ros2' test argument 'retest_until_fail' from command line to '0'
+[0.216s] DEBUG:colcon.colcon_core.verb.test:Testing package 'franka_ros2' with the following arguments: {'build_base': '/home/pnp/franka_ros2_ws/build/franka_ros2', 'ctest_args': None, 'install_base': '/home/pnp/franka_ros2_ws/install/franka_ros2', 'path': '/home/pnp/franka_ros2_ws/src/franka_ros2', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.216s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.217s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.217s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/pnp/franka_ros2_ws/src/franka_msgs' with build type 'ament_cmake'
+[0.217s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/pnp/franka_ros2_ws/src/franka_msgs'
+[0.219s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.219s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.219s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.221s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/pnp/franka_ros2_ws/src/franka_description' with build type 'ament_cmake'
+[0.221s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/pnp/franka_ros2_ws/src/franka_description'
+[0.221s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.222s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.223s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/pnp/franka_ros2_ws/src/integration_launch_testing' with build type 'ament_cmake'
+[0.223s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/pnp/franka_ros2_ws/src/integration_launch_testing'
+[0.223s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.223s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.248s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/integration_launch_testing:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/integration_launch_testing:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/integration_launch_testing/lib:${LD_LIBRARY_PATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[0.249s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pnp/franka_ros2_ws/build/franka_msgs': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[0.250s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pnp/franka_ros2_ws/build/franka_description': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_description:/opt/openrobots:/opt/openrobots /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[2.051s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/pnp/franka_ros2_ws/src/franka_hardware' with build type 'ament_cmake'
+[2.051s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pnp/franka_ros2_ws/build/franka_msgs' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[2.051s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/pnp/franka_ros2_ws/src/franka_hardware'
+[2.052s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.052s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.055s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/pnp/franka_ros2_ws/src/franka_gripper' with build type 'ament_cmake'
+[2.055s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/pnp/franka_ros2_ws/src/franka_gripper'
+[2.055s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.055s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.071s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pnp/franka_ros2_ws/build/franka_hardware': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[2.073s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pnp/franka_ros2_ws/build/franka_gripper': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_gripper/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages:/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[2.073s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pnp/franka_ros2_ws/build/franka_description' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_description:/opt/openrobots:/opt/openrobots /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[2.349s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/integration_launch_testing:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/integration_launch_testing:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/integration_launch_testing/lib:${LD_LIBRARY_PATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[3.882s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pnp/franka_ros2_ws/build/franka_gripper' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_gripper/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages:/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[12.387s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/pnp/franka_ros2_ws/src/franka_semantic_components' with build type 'ament_cmake'
+[12.387s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/pnp/franka_ros2_ws/src/franka_semantic_components'
+[12.387s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.388s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.388s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pnp/franka_ros2_ws/build/franka_hardware' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[12.389s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/pnp/franka_ros2_ws/src/franka_gazebo/franka_ign_ros2_control' with build type 'ament_cmake'
+[12.390s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/pnp/franka_ros2_ws/src/franka_gazebo/franka_ign_ros2_control'
+[12.390s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.390s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.391s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/pnp/franka_ros2_ws/src/franka_fr3_moveit_config' with build type 'ament_cmake'
+[12.391s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/pnp/franka_ros2_ws/src/franka_fr3_moveit_config'
+[12.391s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.391s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.404s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pnp/franka_ros2_ws/build/franka_semantic_components': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[12.410s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pnp/franka_ros2_ws/build/franka_ign_ros2_control': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[12.412s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_fr3_moveit_config:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_fr3_moveit_config:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_gripper/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages:/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[13.452s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/pnp/franka_ros2_ws/src/franka_gazebo/franka_gazebo_bringup' with build type 'ament_cmake'
+[13.452s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/pnp/franka_ros2_ws/src/franka_gazebo/franka_gazebo_bringup'
+[13.452s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[13.452s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pnp/franka_ros2_ws/build/franka_ign_ros2_control' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[13.452s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[13.469s] Level 5:colcon.colcon_cmake.task.cmake.test:No ctests found in '/home/pnp/franka_ros2_ws/src/franka_gazebo/franka_gazebo_bringup'
+[14.415s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/pnp/franka_ros2_ws/src/franka_robot_state_broadcaster' with build type 'ament_cmake'
+[14.415s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/pnp/franka_ros2_ws/src/franka_robot_state_broadcaster'
+[14.416s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pnp/franka_ros2_ws/build/franka_semantic_components' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[14.416s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.416s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.418s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/pnp/franka_ros2_ws/src/franka_example_controllers' with build type 'ament_cmake'
+[14.418s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/pnp/franka_ros2_ws/src/franka_example_controllers'
+[14.418s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.418s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.434s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/lib:/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[14.437s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pnp/franka_ros2_ws/build/franka_example_controllers': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_example_controllers:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_example_controllers:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_example_controllers/lib:/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[14.944s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_fr3_moveit_config:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_fr3_moveit_config:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_gripper/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages:/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[15.609s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/pnp/franka_ros2_ws/src/franka_bringup' with build type 'ament_cmake'
+[15.609s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/pnp/franka_ros2_ws/src/franka_bringup'
+[15.610s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.610s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/lib:/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[15.632s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pnp/franka_ros2_ws/build/franka_bringup': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_bringup:/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_bringup:/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/lib:/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[17.006s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pnp/franka_ros2_ws/build/franka_bringup' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_bringup:/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_bringup:/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/lib:/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[18.372s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/pnp/franka_ros2_ws/src/franka_ros2' with build type 'ament_cmake'
+[18.372s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/pnp/franka_ros2_ws/src/franka_ros2'
+[18.372s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[18.372s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[18.372s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pnp/franka_ros2_ws/build/franka_example_controllers' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_example_controllers:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_example_controllers:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_example_controllers/lib:/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[18.400s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pnp/franka_ros2_ws/build/franka_ros2': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_ros2:/home/pnp/franka_ros2_ws/install/franka_bringup:/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_gazebo_bringup:/home/pnp/franka_ros2_ws/install/franka_example_controllers:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control:/home/pnp/franka_ros2_ws/install/franka_fr3_moveit_config:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_ros2:/home/pnp/franka_ros2_ws/install/franka_bringup:/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_gazebo_bringup:/home/pnp/franka_ros2_ws/install/franka_example_controllers:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control:/home/pnp/franka_ros2_ws/install/franka_fr3_moveit_config:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/lib:/home/pnp/franka_ros2_ws/install/franka_example_controllers/lib:/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_gripper/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages:/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[19.242s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[19.243s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[19.243s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[19.243s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[19.243s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pnp/franka_ros2_ws/build/franka_ros2' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_ros2:/home/pnp/franka_ros2_ws/install/franka_bringup:/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_gazebo_bringup:/home/pnp/franka_ros2_ws/install/franka_example_controllers:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control:/home/pnp/franka_ros2_ws/install/franka_fr3_moveit_config:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_ros2:/home/pnp/franka_ros2_ws/install/franka_bringup:/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_gazebo_bringup:/home/pnp/franka_ros2_ws/install/franka_example_controllers:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control:/home/pnp/franka_ros2_ws/install/franka_fr3_moveit_config:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/lib:/home/pnp/franka_ros2_ws/install/franka_example_controllers/lib:/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_gripper/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages:/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[19.246s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[19.246s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[19.246s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[19.255s] DEBUG:colcon.colcon_core.event_reactor:joined thread

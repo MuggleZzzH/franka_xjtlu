@@ -1,0 +1,8 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_bringup':
+ - /opt/ros/humble/bin/ament_copyright --xunit-file /home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/copyright.xunit.xml
+
+No problems found, checked 5 files
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/copyright.xunit.xml'

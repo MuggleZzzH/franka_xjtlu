@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="franka_semantic_components.xmllint"
+  tests="1"
+  errors="0"
+  failures="0"
+  time="0.619"
+>
+  <testcase
+    name="package.xml"
+    classname="franka_semantic_components.xmllint"/>
+  <system-out>Checked files:
+* package.xml</system-out>
+</testsuite>

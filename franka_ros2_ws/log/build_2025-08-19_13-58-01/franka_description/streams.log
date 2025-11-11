@@ -1,0 +1,179 @@
+[0.009s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/pnp/franka_ros2_ws/src/franka_description -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pnp/franka_ros2_ws/install/franka_description
+[0.092s] -- The C compiler identification is GNU 11.4.0
+[0.156s] -- The CXX compiler identification is GNU 11.4.0
+[0.164s] -- Detecting C compiler ABI info
+[0.219s] -- Detecting C compiler ABI info - done
+[0.226s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.226s] -- Detecting C compile features
+[0.227s] -- Detecting C compile features - done
+[0.230s] -- Detecting CXX compiler ABI info
+[0.285s] -- Detecting CXX compiler ABI info - done
+[0.292s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.292s] -- Detecting CXX compile features
+[0.292s] -- Detecting CXX compile features - done
+[0.293s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.405s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.456s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.477s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.840s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.849s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.851s] -- Added test 'lint_cmake' to check CMake code style
+[0.852s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.857s] -- Added test 'xmllint' to check XML markup files
+[0.858s] -- Configuring done
+[0.860s] -- Generating done
+[0.861s] -- Build files have been written to: /home/pnp/franka_ros2_ws/build/franka_description
+[0.865s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/pnp/franka_ros2_ws/src/franka_description -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pnp/franka_ros2_ws/install/franka_description
+[0.866s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/franka_description -- -j12 -l12
+[0.892s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/franka_description -- -j12 -l12
+[0.893s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/franka_description
+[0.899s] -- Install configuration: "Release"
+[0.900s] -- Execute custom install script
+[0.900s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//launch/visualize_franka.launch.py
+[0.907s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//launch/visualize_franka_duo.launch.py
+[0.914s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/common/franka_arm.ros2_control.xacro
+[0.920s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/common/franka_arm.srdf.xacro
+[0.926s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/common/franka_arm.xacro
+[0.932s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/common/franka_robot.xacro
+[0.939s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/common/group_definition.xacro
+[0.946s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/common/utils.xacro
+[0.952s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fer/dynamics.yaml
+[0.957s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fer/fer.srdf.xacro
+[0.963s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fer/fer.urdf.xacro
+[0.968s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fer/inertials.yaml
+[0.973s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fer/joint_limits.yaml
+[0.979s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fer/kinematics.yaml
+[0.984s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fp3/dynamics.yaml
+[0.990s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fp3/fp3.srdf.xacro
+[0.996s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fp3/fp3.urdf.xacro
+[1.002s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fp3/inertials.yaml
+[1.007s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fp3/joint_limits.yaml
+[1.013s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fp3/kinematics.yaml
+[1.019s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3/dynamics.yaml
+[1.024s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3/fr3.srdf.xacro
+[1.030s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3/fr3.urdf.xacro
+[1.036s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3/inertials.yaml
+[1.042s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3/joint_limits.yaml
+[1.048s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3/kinematics.yaml
+[1.055s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3_duo/fr3_duo.urdf.xacro
+[1.061s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3_duo/fr3_duo_arm.urdf.xacro
+[1.067s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3_duo/fr3_duo_cover/fr3_duo_cover.xacro
+[1.073s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3_duo/fr3_duo_cover/inertials.yaml
+[1.078s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3_duo/fr3_duo_cover/kinematics.yaml
+[1.083s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3_duo/fr3_duo_fixed_structure.urdf.xacro
+[1.090s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3_duo/fr3_duo_mount/fr3_duo_mount.xacro
+[1.096s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3_duo/fr3_duo_mount/inertials.yaml
+[1.103s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3_duo/fr3_duo_mount/kinematics.yaml
+[1.108s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3v2/dynamics.yaml
+[1.113s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3v2/fr3v2.srdf.xacro
+[1.118s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3v2/fr3v2.urdf.xacro
+[1.124s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3v2/inertials.yaml
+[1.131s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3v2/joint_limits.yaml
+[1.137s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//robots/fr3v2/kinematics.yaml
+[1.143s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//end_effectors/cobot_pump/cobot_pump.urdf.xacro
+[1.149s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//end_effectors/cobot_pump/cobot_pump_arguments.xacro
+[1.156s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//end_effectors/cobot_pump/inertials.yaml
+[1.161s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//end_effectors/common/ee_with_one_link.xacro
+[1.168s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//end_effectors/common/franka_hand.xacro
+[1.175s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//end_effectors/common/utils.xacro
+[1.182s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//end_effectors/franka_hand/franka_hand.srdf.xacro
+[1.189s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//end_effectors/franka_hand/franka_hand.urdf.xacro
+[1.195s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//end_effectors/franka_hand/franka_hand_arguments.xacro
+[1.201s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//end_effectors/franka_hand/inertials.yaml
+[1.208s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/collision/hand.stl
+[1.214s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/collision/link0.stl
+[1.219s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/collision/link1.stl
+[1.224s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/collision/link2.stl
+[1.231s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/collision/link3.stl
+[1.237s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/collision/link4.stl
+[1.244s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/collision/link5.stl
+[1.250s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/collision/link6.stl
+[1.257s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/collision/link7.stl
+[1.263s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/visual/finger.dae
+[1.269s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/visual/hand.dae
+[1.275s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/visual/link0.dae
+[1.282s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/visual/link1.dae
+[1.288s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/visual/link2.dae
+[1.295s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/visual/link3.dae
+[1.302s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/visual/link4.dae
+[1.308s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/visual/link5.dae
+[1.314s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/visual/link6.dae
+[1.321s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fer/visual/link7.dae
+[1.326s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/collision/link0.stl
+[1.333s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/collision/link1.stl
+[1.340s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/collision/link2.stl
+[1.347s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/collision/link3.stl
+[1.354s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/collision/link4.stl
+[1.360s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/collision/link5.stl
+[1.366s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/collision/link6.stl
+[1.372s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/collision/link7.stl
+[1.377s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/visual/link0.dae
+[1.384s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/visual/link1.dae
+[1.389s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/visual/link2.dae
+[1.396s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/visual/link3.dae
+[1.403s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/visual/link4.dae
+[1.410s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/visual/link5.dae
+[1.416s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/visual/link6.dae
+[1.422s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fp3/visual/link7.dae
+[1.429s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/collision/link0.stl
+[1.434s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/collision/link1.stl
+[1.440s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/collision/link2.stl
+[1.447s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/collision/link3.stl
+[1.453s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/collision/link4.stl
+[1.459s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/collision/link5.stl
+[1.464s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/collision/link6.stl
+[1.470s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/collision/link7.stl
+[1.476s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/visual/link0.dae
+[1.482s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/visual/link1.dae
+[1.488s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/visual/link2.dae
+[1.494s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/visual/link3.dae
+[1.499s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/visual/link4.dae
+[1.505s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/visual/link5.dae
+[1.510s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/visual/link6.dae
+[1.517s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3/visual/link7.dae
+[1.522s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3_duo/cover/collision/fr3_duo_cover.stl
+[1.530s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3_duo/cover/visual/fr3_duo_cover.dae
+[1.536s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3_duo/mount/collision/fr3_duo_mount.stl
+[1.541s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3_duo/mount/visual/fr3_duo_mount.dae
+[1.547s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/collision/link0.stl
+[1.554s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/collision/link1.stl
+[1.560s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/collision/link2.stl
+[1.566s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/collision/link3.stl
+[1.572s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/collision/link4.stl
+[1.577s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/collision/link5.stl
+[1.584s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/collision/link6.stl
+[1.590s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/collision/link7.stl
+[1.598s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/visual/link0.dae
+[1.603s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/visual/link1.dae
+[1.609s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/visual/link2.dae
+[1.615s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/visual/link3.dae
+[1.623s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/visual/link4.dae
+[1.630s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/visual/link5.dae
+[1.639s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/visual/link6.dae
+[1.648s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_arms/fr3v2/visual/link7.dae
+[1.654s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_ee/cobot_pump/collision/cobot_pump.stl
+[1.663s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_ee/cobot_pump/visual/cobot_pump.dae
+[1.671s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_ee/franka_hand_black/collision/hand.stl
+[1.678s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_ee/franka_hand_black/visual/finger.dae
+[1.686s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_ee/franka_hand_black/visual/hand.dae
+[1.695s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_ee/franka_hand_white/collision/hand.stl
+[1.700s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_ee/franka_hand_white/visual/finger.dae
+[1.708s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//meshes/robot_ee/franka_hand_white/visual/hand.dae
+[1.716s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//rviz/visualize_franka.rviz
+[1.722s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description//rviz/visualize_franka_duo.rviz
+[1.730s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/ament_index/resource_index/package_run_dependencies/franka_description
+[1.736s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/ament_index/resource_index/parent_prefix_path/franka_description
+[1.742s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description/environment/ament_prefix_path.sh
+[1.749s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description/environment/ament_prefix_path.dsv
+[1.757s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description/environment/path.sh
+[1.765s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description/environment/path.dsv
+[1.771s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description/local_setup.bash
+[1.776s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description/local_setup.sh
+[1.781s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description/local_setup.zsh
+[1.788s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description/local_setup.dsv
+[1.794s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description/package.dsv
+[1.800s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/ament_index/resource_index/packages/franka_description
+[1.807s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description/cmake/franka_descriptionConfig.cmake
+[1.814s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description/cmake/franka_descriptionConfig-version.cmake
+[1.819s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_description/share/franka_description/package.xml
+[1.828s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/franka_description

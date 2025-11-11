@@ -1,0 +1,15 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/integration_launch_testing':
+ - /opt/ros/humble/bin/ament_flake8 --xunit-file /home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/flake8.xunit.xml
+
+
+2 files checked
+No problems found
+
+Checked files:
+
+* ./test/test_franka_gripper_position.py
+* ./test/test_move_to_start_example_controller.py
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/flake8.xunit.xml'

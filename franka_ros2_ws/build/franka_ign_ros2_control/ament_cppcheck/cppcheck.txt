@@ -1,0 +1,8 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_gazebo/franka_ign_ros2_control':
+ - /opt/ros/humble/bin/ament_cppcheck --xunit-file /home/pnp/franka_ros2_ws/build/franka_ign_ros2_control/test_results/franka_ign_ros2_control/cppcheck.xunit.xml --include_dirs /home/pnp/franka_ros2_ws/src/franka_gazebo/franka_ign_ros2_control/include
+
+cppcheck 2.7 has known performance issues and therefore will not be used, set the AMENT_CPPCHECK_ALLOW_SLOW_VERSIONS environment variable to override this.
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_ign_ros2_control/test_results/franka_ign_ros2_control/cppcheck.xunit.xml'

@@ -1,0 +1,23 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/build/franka_description':
+ - /usr/bin/python3 -u -m pytest /home/pnp/franka_ros2_ws/src/franka_description/test/urdf_tests.py -o cache_dir=/home/pnp/franka_ros2_ws/build/franka_description/ament_cmake_pytest/franka_description_urdf_tests/.cache --junit-xml=/home/pnp/franka_ros2_ws/build/franka_description/test_results/franka_description/franka_description_urdf_tests.xunit.xml --junit-prefix=franka_description
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0
+cachedir: build/franka_description/ament_cmake_pytest/franka_description_urdf_tests/.cache
+rootdir: /home/pnp/franka_ros2_ws
+plugins: launch-testing-ros-0.19.10, launch-testing-1.0.10, ament-flake8-0.12.14, ament-copyright-0.12.14, ament-lint-0.12.14, ament-pep257-0.12.14, ament-xmllint-0.12.14, cov-3.0.0, colcon-core-0.20.0
+collected 5 items
+
+../../src/franka_description/test/urdf_tests.py .....                    [100%]
+
+=============================== warnings summary ===============================
+../../../../../opt/ros/humble/local/lib/python3.10/dist-packages/xacro/__init__.py:116
+  Warning: private variables, such as '_ConstructUnits__ConstructUnitsValue', will be normal attributes in 3.11
+
+-- Docs: https://docs.pytest.org/en/stable/warnings.html
+- generated xml file: /home/pnp/franka_ros2_ws/build/franka_description/test_results/franka_description/franka_description_urdf_tests.xunit.xml -
+========================= 5 passed, 1 warning in 0.37s =========================
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_description/test_results/franka_description/franka_description_urdf_tests.xunit.xml'

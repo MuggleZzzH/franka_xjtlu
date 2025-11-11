@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-088498f7a9b0aad4317c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.2"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "franka_ign_ros2_control",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "franka_ign_ros2_control-system::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-franka_ign_ros2_control-system-Release-28a39a23eb5cdd24f513.json",
+					"name" : "franka_ign_ros2_control-system",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "franka_ign_ros2_control_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-franka_ign_ros2_control_uninstall-Release-05a8278f8c2ad3d1ba12.json",
+					"name" : "franka_ign_ros2_control_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ign_hardware_plugins::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ign_hardware_plugins-Release-753e94ec12dd704a33ae.json",
+					"name" : "ign_hardware_plugins",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-3bf18c8d6b92842b9c3c.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/pnp/franka_ros2_ws/build/franka_ign_ros2_control",
+		"source" : "/home/pnp/franka_ros2_ws/src/franka_gazebo/franka_ign_ros2_control"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

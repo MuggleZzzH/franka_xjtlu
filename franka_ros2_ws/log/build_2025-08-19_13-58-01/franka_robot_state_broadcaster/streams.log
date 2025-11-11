@@ -1,0 +1,113 @@
+[0.012s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/pnp/franka_ros2_ws/src/franka_robot_state_broadcaster -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster
+[0.054s] -- The C compiler identification is GNU 11.4.0
+[0.094s] -- The CXX compiler identification is GNU 11.4.0
+[0.100s] -- Detecting C compiler ABI info
+[0.149s] -- Detecting C compiler ABI info - done
+[0.154s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.154s] -- Detecting C compile features
+[0.154s] -- Detecting C compile features - done
+[0.156s] -- Detecting CXX compiler ABI info
+[0.221s] -- Detecting CXX compiler ABI info - done
+[0.226s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.226s] -- Detecting CXX compile features
+[0.226s] -- Detecting CXX compile features - done
+[0.228s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.340s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.387s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.408s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.431s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.435s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.441s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.449s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.460s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.471s] -- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)
+[0.551s] -- Found controller_interface: 2.51.0 (/opt/ros/humble/share/controller_interface/cmake)
+[0.608s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.610s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.628s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.674s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.677s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.693s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.696s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.704s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.713s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.718s] -- Looking for pthread.h
+[0.769s] -- Looking for pthread.h - found
+[0.769s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.820s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.821s] -- Found Threads: TRUE  
+[0.857s] -- Found controller_manager: 2.51.0 (/opt/ros/humble/share/controller_manager/cmake)
+[0.883s] -- Found franka_msgs: 2.0.2 (/home/pnp/franka_ros2_ws/install/franka_msgs/share/franka_msgs/cmake)
+[0.898s] -- Found franka_semantic_components: 2.0.2 (/home/pnp/franka_ros2_ws/install/franka_semantic_components/share/franka_semantic_components/cmake)
+[0.918s] -- Found generate_parameter_library: 0.5.0 (/opt/ros/humble/share/generate_parameter_library/cmake)
+[0.919s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.933s] -- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.981s] -- Found ament_cmake_gmock: 1.3.12 (/opt/ros/humble/share/ament_cmake_gmock/cmake)
+[0.983s] -- Found ament_cmake_clang_format: 0.12.14 (/opt/ros/humble/share/ament_cmake_clang_format/cmake)
+[0.984s] -- Found ament_cmake_copyright: 0.12.14 (/opt/ros/humble/share/ament_cmake_copyright/cmake)
+[0.985s] -- Found ament_cmake_cppcheck: 0.12.14 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[0.987s] -- Found ament_cmake_flake8: 0.12.14 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[0.988s] -- Found ament_cmake_lint_cmake: 0.12.14 (/opt/ros/humble/share/ament_cmake_lint_cmake/cmake)
+[0.989s] -- Found ament_cmake_pep257: 0.12.14 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[0.991s] -- Found ament_cmake_xmllint: 0.12.14 (/opt/ros/humble/share/ament_cmake_xmllint/cmake)
+[0.992s] -- Found ros2_control_test_assets: 2.51.0 (/opt/ros/humble/share/ros2_control_test_assets/cmake)
+[0.996s] -- Found gmock sources under '/opt/ros/humble/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[0.999s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[1.000s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[1.012s] -- Found gmock sources under '/opt/ros/humble/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[1.012s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[1.012s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[1.069s] -- Configuring done
+[1.120s] -- Generating done
+[1.129s] -- Build files have been written to: /home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster
+[1.138s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/pnp/franka_ros2_ws/src/franka_robot_state_broadcaster -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster
+[1.139s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster -- -j12 -l12
+[1.175s] [  7%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/src/gmock-all.cc.o[0m
+[1.176s] [ 15%] [32mBuilding CXX object gmock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o[0m
+[1.176s] [ 23%] [34m[1mRunning `/opt/ros/humble/bin/generate_parameter_library_cpp /home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster/include/franka_robot_state_broadcaster/franka_robot_state_broadcaster_parameters.hpp /home/pnp/franka_ros2_ws/src/franka_robot_state_broadcaster/src/franka_robot_state_broadcaster_parameters.yaml `[0m
+[1.176s] [ 30%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/opt/ros/humble/src/gtest_vendor/src/gtest-all.cc.o[0m
+[1.342s] [ 38%] [34m[1mCreating deprecated header file /home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster/include/franka_robot_state_broadcaster_parameters.hpp[0m
+[1.358s] [ 38%] Built target franka_robot_state_broadcaster_parameters
+[1.374s] [ 46%] [32mBuilding CXX object CMakeFiles/franka_robot_state_broadcaster.dir/src/franka_robot_state_broadcaster.cpp.o[0m
+[2.156s] [ 53%] [32m[1mLinking CXX static library libgmock_main.a[0m
+[2.217s] [ 53%] Built target gmock_main
+[13.531s] [ 61%] [32m[1mLinking CXX static library libgmock.a[0m
+[13.611s] [ 61%] Built target gmock
+[16.134s] [ 69%] [32m[1mLinking CXX shared library libfranka_robot_state_broadcaster.so[0m
+[16.360s] [ 69%] Built target franka_robot_state_broadcaster
+[16.378s] [ 76%] [32mBuilding CXX object CMakeFiles/test_load_franka_robot_state_broadcaster.dir/test/test_load_franka_robot_state_broadcaster.cpp.o[0m
+[16.380s] [ 84%] [32mBuilding CXX object CMakeFiles/franka_robot_state_broadcaster_test.dir/test/test_franka_robot_state_broadcaster.cpp.o[0m
+[21.492s] [ 92%] [32m[1mLinking CXX executable franka_robot_state_broadcaster_test[0m
+[21.745s] [ 92%] Built target franka_robot_state_broadcaster_test
+[22.569s] [100%] [32m[1mLinking CXX executable test_load_franka_robot_state_broadcaster[0m
+[22.809s] [100%] Built target test_load_franka_robot_state_broadcaster
+[22.820s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster -- -j12 -l12
+[22.821s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster
+[22.827s] -- Install configuration: "Release"
+[22.827s] -- Execute custom install script
+[22.828s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/include/franka_robot_state_broadcaster/franka_robot_state_broadcaster_parameters.hpp
+[22.836s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster//franka_robot_state_broadcaster.xml
+[22.843s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/lib/libfranka_robot_state_broadcaster.so
+[22.850s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/include/franka_robot_state_broadcaster/franka_robot_state_broadcaster.hpp
+[22.858s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/environment/library_path.sh
+[22.865s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/environment/library_path.dsv
+[22.872s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/ament_index/resource_index/package_run_dependencies/franka_robot_state_broadcaster
+[22.878s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/ament_index/resource_index/parent_prefix_path/franka_robot_state_broadcaster
+[22.886s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/environment/ament_prefix_path.sh
+[22.893s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/environment/ament_prefix_path.dsv
+[22.900s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/environment/path.sh
+[22.908s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/environment/path.dsv
+[22.915s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/local_setup.bash
+[22.921s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/local_setup.sh
+[22.928s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/local_setup.zsh
+[22.936s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/local_setup.dsv
+[22.943s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/package.dsv
+[22.951s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/ament_index/resource_index/packages/franka_robot_state_broadcaster
+[22.958s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/ament_index/resource_index/controller_interface__pluginlib__plugin/franka_robot_state_broadcaster
+[22.966s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/cmake/ament_cmake_export_dependencies-extras.cmake
+[22.973s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/cmake/ament_cmake_export_include_directories-extras.cmake
+[22.980s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/cmake/ament_cmake_export_libraries-extras.cmake
+[22.986s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/cmake/franka_robot_state_broadcasterConfig.cmake
+[22.993s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/cmake/franka_robot_state_broadcasterConfig-version.cmake
+[23.001s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/share/franka_robot_state_broadcaster/package.xml
+[23.009s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster

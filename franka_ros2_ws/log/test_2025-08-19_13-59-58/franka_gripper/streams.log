@@ -1,0 +1,126 @@
+[0.018s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_gripper': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_gripper/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages:/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[0.021s] UpdateCTestConfiguration  from :/home/pnp/franka_ros2_ws/build/franka_gripper/CTestConfiguration.ini
+[0.021s] Parse Config file:/home/pnp/franka_ros2_ws/build/franka_gripper/CTestConfiguration.ini
+[0.022s]    Site: pnp
+[0.022s]    Build name: (empty)
+[0.022s]  Add coverage exclude regular expressions.
+[0.022s] Create new tag: 20250819-0600 - Experimental
+[0.022s] UpdateCTestConfiguration  from :/home/pnp/franka_ros2_ws/build/franka_gripper/CTestConfiguration.ini
+[0.023s] Parse Config file:/home/pnp/franka_ros2_ws/build/franka_gripper/CTestConfiguration.ini
+[0.023s] Test project /home/pnp/franka_ros2_ws/build/franka_gripper
+[0.023s] Constructing a list of tests
+[0.023s] Done constructing a list of tests
+[0.023s] Updating test list for fixtures
+[0.023s] Added 0 tests to meet fixture requirements
+[0.023s] Checking test dependency graph...
+[0.023s] Checking test dependency graph end
+[0.023s] test 1
+[0.023s]     Start 1: clang_format
+[0.023s] 
+[0.023s] 1: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/clang_format.xunit.xml" "--package-name" "franka_gripper" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/ament_clang_format/clang_format.txt" "--command" "/opt/ros/humble/bin/ament_clang_format" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/clang_format.xunit.xml" "src" "include" "--config" "../.clang-format"
+[0.023s] 1: Test timeout computed to be: 60
+[0.058s] 1: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_gripper':
+[0.058s] 1:  - /opt/ros/humble/bin/ament_clang_format --xunit-file /home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/clang_format.xunit.xml src include --config ../.clang-format
+[0.149s] 1: No code style divergence in file 'src/gripper_action_server.cpp'
+[0.149s] 1: 
+[0.149s] 1: No code style divergence in file 'include/franka_gripper/gripper_action_server.hpp'
+[0.150s] 1: 
+[0.150s] 1: No problems found
+[0.156s] 1: -- run_test.py: return code 0
+[0.156s] 1: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/clang_format.xunit.xml'
+[0.162s] 1/7 Test #1: clang_format .....................   Passed    0.14 sec
+[0.162s] test 2
+[0.162s]     Start 2: copyright
+[0.162s] 
+[0.163s] 2: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/copyright.xunit.xml" "--package-name" "franka_gripper" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/ament_copyright/copyright.txt" "--command" "/opt/ros/humble/bin/ament_copyright" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/copyright.xunit.xml" "launch" "src" "include" "package.xml"
+[0.163s] 2: Test timeout computed to be: 200
+[0.198s] 2: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_gripper':
+[0.198s] 2:  - /opt/ros/humble/bin/ament_copyright --xunit-file /home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/copyright.xunit.xml launch src include package.xml
+[0.296s] 2: No problems found, checked 3 files
+[0.302s] 2: -- run_test.py: return code 0
+[0.302s] 2: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/copyright.xunit.xml'
+[0.308s] 2/7 Test #2: copyright ........................   Passed    0.15 sec
+[0.308s] test 3
+[0.308s]     Start 3: cppcheck
+[0.309s] 
+[0.309s] 3: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/cppcheck.xunit.xml" "--package-name" "franka_gripper" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/ament_cppcheck/cppcheck.txt" "--command" "/opt/ros/humble/bin/ament_cppcheck" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/cppcheck.xunit.xml" "src" "include"
+[0.309s] 3: Test timeout computed to be: 300
+[0.346s] 3: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_gripper':
+[0.346s] 3:  - /opt/ros/humble/bin/ament_cppcheck --xunit-file /home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/cppcheck.xunit.xml src include
+[0.405s] 3: cppcheck 2.7 has known performance issues and therefore will not be used, set the AMENT_CPPCHECK_ALLOW_SLOW_VERSIONS environment variable to override this.
+[0.413s] 3: -- run_test.py: return code 0
+[0.413s] 3: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/cppcheck.xunit.xml'
+[0.420s] 3/7 Test #3: cppcheck .........................   Passed    0.11 sec
+[0.420s] test 4
+[0.420s]     Start 4: lint_cmake
+[0.420s] 
+[0.420s] 4: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/lint_cmake.xunit.xml" "--package-name" "franka_gripper" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/humble/bin/ament_lint_cmake" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/lint_cmake.xunit.xml" "CMakeLists.txt"
+[0.420s] 4: Test timeout computed to be: 60
+[0.458s] 4: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_gripper':
+[0.458s] 4:  - /opt/ros/humble/bin/ament_lint_cmake --xunit-file /home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/lint_cmake.xunit.xml CMakeLists.txt
+[0.501s] 4: 
+[0.501s] 4: No problems found
+[0.508s] 4: -- run_test.py: return code 0
+[0.508s] 4: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/lint_cmake.xunit.xml'
+[0.513s] 4/7 Test #4: lint_cmake .......................   Passed    0.09 sec
+[0.513s] test 5
+[0.513s]     Start 5: flake8
+[0.513s] 
+[0.513s] 5: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/flake8.xunit.xml" "--package-name" "franka_gripper" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/ament_flake8/flake8.txt" "--command" "/opt/ros/humble/bin/ament_flake8" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/flake8.xunit.xml"
+[0.513s] 5: Test timeout computed to be: 60
+[0.548s] 5: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_gripper':
+[0.548s] 5:  - /opt/ros/humble/bin/ament_flake8 --xunit-file /home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/flake8.xunit.xml
+[0.664s] 5: 
+[0.664s] 5: 3 files checked
+[0.664s] 5: No problems found
+[0.664s] 5: 
+[0.664s] 5: Checked files:
+[0.664s] 5: 
+[0.664s] 5: * ./franka_gripper/__init__.py
+[0.664s] 5: * ./scripts/fake_gripper_state_publisher.py
+[0.664s] 5: * ./launch/gripper.launch.py
+[0.676s] 5: -- run_test.py: return code 0
+[0.676s] 5: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/flake8.xunit.xml'
+[0.682s] 5/7 Test #5: flake8 ...........................   Passed    0.17 sec
+[0.683s] test 6
+[0.683s]     Start 6: pep257
+[0.683s] 
+[0.683s] 6: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/pep257.xunit.xml" "--package-name" "franka_gripper" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/ament_pep257/pep257.txt" "--command" "/opt/ros/humble/bin/ament_pep257" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/pep257.xunit.xml"
+[0.683s] 6: Test timeout computed to be: 60
+[0.721s] 6: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_gripper':
+[0.721s] 6:  - /opt/ros/humble/bin/ament_pep257 --xunit-file /home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/pep257.xunit.xml
+[0.791s] 6: checking ./franka_gripper/__init__.py
+[0.791s] 6: checking ./launch/gripper.launch.py
+[0.791s] 6: checking ./scripts/fake_gripper_state_publisher.py
+[0.792s] 6: No problems found
+[0.801s] 6: -- run_test.py: return code 0
+[0.801s] 6: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/pep257.xunit.xml'
+[0.807s] 6/7 Test #6: pep257 ...........................   Passed    0.12 sec
+[0.807s] test 7
+[0.807s]     Start 7: xmllint
+[0.807s] 
+[0.807s] 7: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/xmllint.xunit.xml" "--package-name" "franka_gripper" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/ament_xmllint/xmllint.txt" "--command" "/opt/ros/humble/bin/ament_xmllint" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/xmllint.xunit.xml"
+[0.807s] 7: Test timeout computed to be: 60
+[0.846s] 7: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_gripper':
+[0.846s] 7:  - /opt/ros/humble/bin/ament_xmllint --xunit-file /home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/xmllint.xunit.xml
+[1.812s] 7: File 'package.xml' is valid
+[1.812s] 7: 
+[1.812s] 7: No problems found
+[1.818s] 7: -- run_test.py: return code 0
+[1.818s] 7: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/xmllint.xunit.xml'
+[1.824s] 7/7 Test #7: xmllint ..........................   Passed    1.02 sec
+[1.824s] 
+[1.824s] [0;32m100% tests passed[0;0m, 0 tests failed[0;0m out of 7
+[1.824s] 
+[1.824s] Label Time Summary:
+[1.824s] clang_format    =   0.14 sec*proc (1 test)
+[1.824s] copyright       =   0.15 sec*proc (1 test)
+[1.824s] cppcheck        =   0.11 sec*proc (1 test)
+[1.824s] flake8          =   0.17 sec*proc (1 test)
+[1.824s] lint_cmake      =   0.09 sec*proc (1 test)
+[1.824s] linter          =   1.80 sec*proc (7 tests)
+[1.824s] pep257          =   0.12 sec*proc (1 test)
+[1.824s] xmllint         =   1.02 sec*proc (1 test)
+[1.824s] 
+[1.824s] Total Test time (real) =   1.80 sec
+[1.827s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_gripper' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_gripper:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_gripper/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages:/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process

@@ -1,0 +1,41 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster':
+ - /home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster/test_load_franka_robot_state_broadcaster --gtest_output=xml:/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster/test_results/franka_robot_state_broadcaster/test_load_franka_robot_state_broadcaster.gtest.xml
+
+Running main() from gmock_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TestLoadFrankaRobotStateBroadcaster
+[ RUN      ] TestLoadFrankaRobotStateBroadcaster.load_controller
+[INFO] [1755583213.638478410] [resource_manager]: Loading hardware 'TestActuatorHardware' 
+[INFO] [1755583213.638727252] [resource_manager]: Initialize hardware 'TestActuatorHardware' 
+[INFO] [1755583213.638740509] [resource_manager]: Successful initialization of hardware 'TestActuatorHardware'
+[INFO] [1755583213.638751095] [resource_manager]: Loading hardware 'TestSensorHardware' 
+[INFO] [1755583213.638789494] [resource_manager]: Initialize hardware 'TestSensorHardware' 
+[INFO] [1755583213.638799643] [resource_manager]: Successful initialization of hardware 'TestSensorHardware'
+[INFO] [1755583213.638805441] [resource_manager]: Loading hardware 'TestSystemHardware' 
+[INFO] [1755583213.638842693] [resource_manager]: Initialize hardware 'TestSystemHardware' 
+[INFO] [1755583213.638850941] [resource_manager]: Successful initialization of hardware 'TestSystemHardware'
+[INFO] [1755583213.638864328] [test_system]: Exporting configuration interfaces.
+[WARN] [1755583213.646701710] [test_controller_manager]: 'update_rate' parameter not set, using default value.
+[INFO] [1755583213.648785261] [test_controller_manager]: Loading controller 'test_franka_robot_state_broadcaster'
+[INFO] [1755583213.654900672] [test_controller_manager]: Shutdown request received....
+[INFO] [1755583213.654921024] [test_controller_manager]: Shutting down all controllers in the controller manager.
+[INFO] [1755583213.654928500] [test_controller_manager]: Shutting down controller 'test_franka_robot_state_broadcaster'
+[INFO] [1755583213.654957594] [resource_manager]: 'shutdown' hardware 'TestSystemHardware' 
+[INFO] [1755583213.654961322] [resource_manager]: Successful 'shutdown' of hardware 'TestSystemHardware'
+[INFO] [1755583213.654965385] [resource_manager]: 'shutdown' hardware 'TestSensorHardware' 
+[INFO] [1755583213.654967828] [resource_manager]: Successful 'shutdown' of hardware 'TestSensorHardware'
+[INFO] [1755583213.654971161] [resource_manager]: 'shutdown' hardware 'TestActuatorHardware' 
+[INFO] [1755583213.654973571] [resource_manager]: Successful 'shutdown' of hardware 'TestActuatorHardware'
+[INFO] [1755583213.654975326] [test_controller_manager]: Shutting down the controller manager.
+[       OK ] TestLoadFrankaRobotStateBroadcaster.load_controller (24 ms)
+[----------] 1 test from TestLoadFrankaRobotStateBroadcaster (24 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (24 ms total)
+[  PASSED  ] 1 test.
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster/test_results/franka_robot_state_broadcaster/test_load_franka_robot_state_broadcaster.gtest.xml'
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster/test_results/franka_robot_state_broadcaster/test_load_franka_robot_state_broadcaster.gtest.xml'

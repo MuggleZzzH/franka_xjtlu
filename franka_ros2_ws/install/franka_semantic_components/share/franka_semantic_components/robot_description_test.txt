@@ -1,0 +1,1 @@
+/home/pnp/franka_ros2_ws/src/franka_semantic_components/test/robot_description_test.txt

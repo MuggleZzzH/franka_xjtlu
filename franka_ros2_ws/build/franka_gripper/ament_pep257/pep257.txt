@@ -1,0 +1,11 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_gripper':
+ - /opt/ros/humble/bin/ament_pep257 --xunit-file /home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/pep257.xunit.xml
+
+checking ./franka_gripper/__init__.py
+checking ./launch/gripper.launch.py
+checking ./scripts/fake_gripper_state_publisher.py
+No problems found
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_gripper/test_results/franka_gripper/pep257.xunit.xml'

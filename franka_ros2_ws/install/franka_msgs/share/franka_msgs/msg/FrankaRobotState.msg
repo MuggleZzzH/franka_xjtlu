@@ -1,0 +1,1 @@
+/home/pnp/franka_ros2_ws/src/franka_msgs/msg/FrankaRobotState.msg

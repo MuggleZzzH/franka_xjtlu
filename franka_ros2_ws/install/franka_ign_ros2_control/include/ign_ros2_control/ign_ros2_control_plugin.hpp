@@ -1,0 +1,1 @@
+/home/pnp/franka_ros2_ws/src/franka_gazebo/franka_ign_ros2_control/include/ign_ros2_control/ign_ros2_control_plugin.hpp

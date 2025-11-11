@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="franka_description.flake8"
+  tests="1"
+  errors="0"
+  failures="0"
+  time="0.064"
+>
+  <testcase
+    name="flake8"
+    classname="franka_description.flake8"/>
+  <system-out>Checked files:
+* ./scripts/create_urdf.py
+* ./launch/visualize_franka.launch.py
+* ./launch/visualize_franka_duo.launch.py
+* ./test/urdf_tests.py</system-out>
+</testsuite>

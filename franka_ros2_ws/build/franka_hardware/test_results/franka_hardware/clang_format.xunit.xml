@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="franka_hardware.clang_format"
+  tests="13"
+  errors="0"
+  failures="0"
+  time="0.065"
+>
+  <testcase
+    name="include/franka_hardware/franka_action_server.hpp"
+    classname="franka_hardware.clang_format"/>
+  <testcase
+    name="include/franka_hardware/franka_executor.hpp"
+    classname="franka_hardware.clang_format"/>
+  <testcase
+    name="include/franka_hardware/franka_hardware_interface.hpp"
+    classname="franka_hardware.clang_format"/>
+  <testcase
+    name="include/franka_hardware/franka_param_service_server.hpp"
+    classname="franka_hardware.clang_format"/>
+  <testcase
+    name="include/franka_hardware/model.hpp"
+    classname="franka_hardware.clang_format"/>
+  <testcase
+    name="include/franka_hardware/robot.hpp"
+    classname="franka_hardware.clang_format"/>
+  <testcase
+    name="include/franka_hardware/ros_libfranka_logger.hpp"
+    classname="franka_hardware.clang_format"/>
+  <testcase
+    name="src/franka_action_server.cpp"
+    classname="franka_hardware.clang_format"/>
+  <testcase
+    name="src/franka_executor.cpp"
+    classname="franka_hardware.clang_format"/>
+  <testcase
+    name="src/franka_hardware_interface.cpp"
+    classname="franka_hardware.clang_format"/>
+  <testcase
+    name="src/franka_param_service_server.cpp"
+    classname="franka_hardware.clang_format"/>
+  <testcase
+    name="src/robot.cpp"
+    classname="franka_hardware.clang_format"/>
+  <testcase
+    name="src/ros_libfranka_logger.cpp"
+    classname="franka_hardware.clang_format"/>
+  <system-out>Checked files:
+* include/franka_hardware/franka_action_server.hpp
+* include/franka_hardware/franka_executor.hpp
+* include/franka_hardware/franka_hardware_interface.hpp
+* include/franka_hardware/franka_param_service_server.hpp
+* include/franka_hardware/model.hpp
+* include/franka_hardware/robot.hpp
+* include/franka_hardware/ros_libfranka_logger.hpp
+* src/franka_action_server.cpp
+* src/franka_executor.cpp
+* src/franka_hardware_interface.cpp
+* src/franka_param_service_server.cpp
+* src/robot.cpp
+* src/ros_libfranka_logger.cpp</system-out>
+</testsuite>

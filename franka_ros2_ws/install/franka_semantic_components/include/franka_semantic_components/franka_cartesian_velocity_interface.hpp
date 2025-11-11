@@ -1,0 +1,1 @@
+/home/pnp/franka_ros2_ws/src/franka_semantic_components/include/franka_semantic_components/franka_cartesian_velocity_interface.hpp

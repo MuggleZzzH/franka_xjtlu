@@ -1,0 +1,12 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_robot_state_broadcaster':
+ - /opt/ros/humble/bin/ament_clang_format --xunit-file /home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster/test_results/franka_robot_state_broadcaster/clang_format.xunit.xml src include --config ../.clang-format
+
+No code style divergence in file 'src/franka_robot_state_broadcaster.cpp'
+
+No code style divergence in file 'include/franka_robot_state_broadcaster/franka_robot_state_broadcaster.hpp'
+
+No problems found
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster/test_results/franka_robot_state_broadcaster/clang_format.xunit.xml'

@@ -1,0 +1,8 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_semantic_components':
+ - /opt/ros/humble/bin/ament_cppcheck --xunit-file /home/pnp/franka_ros2_ws/build/franka_semantic_components/test_results/franka_semantic_components/cppcheck.xunit.xml src include
+
+cppcheck 2.7 has known performance issues and therefore will not be used, set the AMENT_CPPCHECK_ALLOW_SLOW_VERSIONS environment variable to override this.
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_semantic_components/test_results/franka_semantic_components/cppcheck.xunit.xml'

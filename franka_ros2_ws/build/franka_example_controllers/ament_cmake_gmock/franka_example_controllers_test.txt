@@ -1,0 +1,41 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/build/franka_example_controllers':
+ - /home/pnp/franka_ros2_ws/build/franka_example_controllers/franka_example_controllers_test --gtest_output=xml:/home/pnp/franka_ros2_ws/build/franka_example_controllers/test_results/franka_example_controllers/franka_example_controllers_test.gtest.xml
+
+Running main() from gmock_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TestLoadGravityCompensationExampleController
+[ RUN      ] TestLoadGravityCompensationExampleController.load_controller
+[INFO] [1755583215.905793514] [resource_manager]: Loading hardware 'TestActuatorHardware' 
+[INFO] [1755583215.906021067] [resource_manager]: Initialize hardware 'TestActuatorHardware' 
+[INFO] [1755583215.906030714] [resource_manager]: Successful initialization of hardware 'TestActuatorHardware'
+[INFO] [1755583215.906038054] [resource_manager]: Loading hardware 'TestSensorHardware' 
+[INFO] [1755583215.906076509] [resource_manager]: Initialize hardware 'TestSensorHardware' 
+[INFO] [1755583215.906080581] [resource_manager]: Successful initialization of hardware 'TestSensorHardware'
+[INFO] [1755583215.906083821] [resource_manager]: Loading hardware 'TestSystemHardware' 
+[INFO] [1755583215.906123070] [resource_manager]: Initialize hardware 'TestSystemHardware' 
+[INFO] [1755583215.906128982] [resource_manager]: Successful initialization of hardware 'TestSystemHardware'
+[INFO] [1755583215.906134701] [test_system]: Exporting configuration interfaces.
+[WARN] [1755583215.911515657] [test_controller_manager]: 'update_rate' parameter not set, using default value.
+[INFO] [1755583215.912723127] [test_controller_manager]: Loading controller 'test_gravity_compensation_example_controller'
+[INFO] [1755583215.919104925] [test_controller_manager]: Shutdown request received....
+[INFO] [1755583215.919119356] [test_controller_manager]: Shutting down all controllers in the controller manager.
+[INFO] [1755583215.919125984] [test_controller_manager]: Shutting down controller 'test_gravity_compensation_example_controller'
+[INFO] [1755583215.919165775] [resource_manager]: 'shutdown' hardware 'TestSystemHardware' 
+[INFO] [1755583215.919169616] [resource_manager]: Successful 'shutdown' of hardware 'TestSystemHardware'
+[INFO] [1755583215.919172915] [resource_manager]: 'shutdown' hardware 'TestSensorHardware' 
+[INFO] [1755583215.919175638] [resource_manager]: Successful 'shutdown' of hardware 'TestSensorHardware'
+[INFO] [1755583215.919178534] [resource_manager]: 'shutdown' hardware 'TestActuatorHardware' 
+[INFO] [1755583215.919181138] [resource_manager]: Successful 'shutdown' of hardware 'TestActuatorHardware'
+[INFO] [1755583215.919182857] [test_controller_manager]: Shutting down the controller manager.
+[       OK ] TestLoadGravityCompensationExampleController.load_controller (19 ms)
+[----------] 1 test from TestLoadGravityCompensationExampleController (19 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (19 ms total)
+[  PASSED  ] 1 test.
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/pnp/franka_ros2_ws/build/franka_example_controllers/test_results/franka_example_controllers/franka_example_controllers_test.gtest.xml'
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_example_controllers/test_results/franka_example_controllers/franka_example_controllers_test.gtest.xml'

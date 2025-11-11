@@ -1,0 +1,1 @@
+/home/pnp/franka_ros2_ws/src/franka_gazebo/franka_gazebo_bringup/launch/gazebo_joint_impedance_controller_example.launch.py

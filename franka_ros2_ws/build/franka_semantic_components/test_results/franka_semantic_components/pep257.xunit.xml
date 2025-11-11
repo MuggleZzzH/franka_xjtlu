@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="franka_semantic_components.pep257"
+  tests="0"
+  errors="0"
+  failures="0"
+  time="0.003"
+>
+  <system-out>Checked files:</system-out>
+</testsuite>

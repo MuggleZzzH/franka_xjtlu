@@ -1,0 +1,1 @@
+/home/pnp/franka_ros2_ws/build/franka_msgs/rosidl_generator_py/franka_msgs/srv/_set_joint_stiffness_s.c

@@ -1,0 +1,18 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_bringup':
+ - /opt/ros/humble/bin/ament_flake8 --xunit-file /home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/flake8.xunit.xml
+
+
+5 files checked
+No problems found
+
+Checked files:
+
+* ./utils/__init__.py
+* ./utils/launch_utils.py
+* ./launch/example.launch.py
+* ./launch/franka.launch.py
+* ./launch/joint_impedance_with_ik_example_controller.launch.py
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/flake8.xunit.xml'

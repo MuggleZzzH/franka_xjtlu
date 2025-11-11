@@ -1,0 +1,26 @@
+[0.008s] Invoking command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/integration_launch_testing -- -j12 -l12
+[0.042s] Invoked command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/integration_launch_testing -- -j12 -l12
+[0.043s] Invoking command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/integration_launch_testing
+[0.051s] -- Install configuration: "Release"
+[0.051s] -- Execute custom install script
+[0.052s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/test/test_franka_gripper_position.py
+[0.052s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/test/test_move_to_start_example_controller.py
+[0.052s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/environment/library_path.sh
+[0.052s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/environment/library_path.dsv
+[0.052s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/ament_index/resource_index/package_run_dependencies/integration_launch_testing
+[0.052s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/ament_index/resource_index/parent_prefix_path/integration_launch_testing
+[0.052s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/environment/ament_prefix_path.sh
+[0.053s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/environment/ament_prefix_path.dsv
+[0.053s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/environment/path.sh
+[0.053s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/environment/path.dsv
+[0.053s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/local_setup.bash
+[0.054s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/local_setup.sh
+[0.054s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/local_setup.zsh
+[0.054s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/local_setup.dsv
+[0.054s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/package.dsv
+[0.063s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/ament_index/resource_index/packages/integration_launch_testing
+[0.063s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/cmake/ament_cmake_export_libraries-extras.cmake
+[0.063s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/cmake/integration_launch_testingConfig.cmake
+[0.063s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/cmake/integration_launch_testingConfig-version.cmake
+[0.063s] -- Up-to-date symlink: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/package.xml
+[0.066s] Invoked command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/integration_launch_testing

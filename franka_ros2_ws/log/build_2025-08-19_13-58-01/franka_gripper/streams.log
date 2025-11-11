@@ -1,0 +1,100 @@
+[0.008s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_gripper': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/pnp/franka_ros2_ws/src/franka_gripper -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pnp/franka_ros2_ws/install/franka_gripper
+[0.049s] -- The C compiler identification is GNU 11.4.0
+[0.083s] -- The CXX compiler identification is GNU 11.4.0
+[0.087s] -- Detecting C compiler ABI info
+[0.140s] -- Detecting C compiler ABI info - done
+[0.145s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.145s] -- Detecting C compile features
+[0.145s] -- Detecting C compile features - done
+[0.147s] -- Detecting CXX compiler ABI info
+[0.201s] -- Detecting CXX compiler ABI info - done
+[0.208s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.208s] -- Detecting CXX compile features
+[0.208s] -- Detecting CXX compile features - done
+[0.210s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.312s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.350s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.366s] -- Found franka_msgs: 2.0.2 (/home/pnp/franka_ros2_ws/install/franka_msgs/share/franka_msgs/cmake)
+[0.388s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.391s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.396s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.403s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.414s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.475s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.499s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.501s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.563s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.582s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.611s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.616s] -- Looking for pthread.h
+[0.663s] -- Looking for pthread.h - found
+[0.663s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.715s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.715s] -- Found Threads: TRUE  
+[0.739s] -- Found rclcpp_action: 16.0.14 (/opt/ros/humble/share/rclcpp_action/cmake)
+[0.746s] -- Found rclcpp_components: 16.0.14 (/opt/ros/humble/share/rclcpp_components/cmake)
+[0.767s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[0.775s] -- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)
+[0.873s] -- Found ament_cmake_clang_format: 0.12.14 (/opt/ros/humble/share/ament_cmake_clang_format/cmake)
+[0.874s] -- Found ament_cmake_copyright: 0.12.14 (/opt/ros/humble/share/ament_cmake_copyright/cmake)
+[0.875s] -- Found ament_cmake_cppcheck: 0.12.14 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[0.876s] -- Found ament_cmake_flake8: 0.12.14 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[0.878s] -- Found ament_cmake_lint_cmake: 0.12.14 (/opt/ros/humble/share/ament_cmake_lint_cmake/cmake)
+[0.879s] -- Found ament_cmake_pep257: 0.12.14 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[0.880s] -- Found ament_cmake_xmllint: 0.12.14 (/opt/ros/humble/share/ament_cmake_xmllint/cmake)
+[0.922s] -- Configuring done
+[0.932s] -- Generating done
+[0.935s] -- Build files have been written to: /home/pnp/franka_ros2_ws/build/franka_gripper
+[0.943s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_gripper' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/pnp/franka_ros2_ws/src/franka_gripper -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pnp/franka_ros2_ws/install/franka_gripper
+[0.943s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_gripper': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/franka_gripper -- -j12 -l12
+[0.978s] [ 25%] [32mBuilding CXX object CMakeFiles/gripper_server.dir/src/gripper_action_server.cpp.o[0m
+[0.980s] [ 50%] [32mBuilding CXX object CMakeFiles/franka_gripper_node.dir/rclcpp_components/node_main_franka_gripper_node.cpp.o[0m
+[0.982s] [ 50%] Built target ament_cmake_python_symlink_franka_gripper
+[1.252s] running egg_info
+[1.254s] creating franka_gripper.egg-info
+[1.255s] writing franka_gripper.egg-info/PKG-INFO
+[1.255s] writing dependency_links to franka_gripper.egg-info/dependency_links.txt
+[1.255s] writing top-level names to franka_gripper.egg-info/top_level.txt
+[1.255s] writing manifest file 'franka_gripper.egg-info/SOURCES.txt'
+[1.255s] reading manifest file 'franka_gripper.egg-info/SOURCES.txt'
+[1.256s] writing manifest file 'franka_gripper.egg-info/SOURCES.txt'
+[1.293s] [ 50%] Built target ament_cmake_python_build_franka_gripper_egg
+[4.459s] [ 75%] [32m[1mLinking CXX executable franka_gripper_node[0m
+[4.588s] [ 75%] Built target franka_gripper_node
+[14.555s] [100%] [32m[1mLinking CXX shared library libgripper_server.so[0m
+[14.734s] [100%] Built target gripper_server
+[14.745s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_gripper' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/franka_gripper -- -j12 -l12
+[14.747s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_gripper': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/franka_gripper
+[14.754s] -- Install configuration: "Release"
+[14.755s] -- Execute custom install script
+[14.755s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/lib/franka_gripper/franka_gripper_node
+[14.763s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/lib/libgripper_server.so
+[14.772s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper//launch/gripper.launch.py
+[14.781s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper//config/franka_gripper_node.yaml
+[14.789s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/environment/pythonpath.sh
+[14.797s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/environment/pythonpath.dsv
+[14.806s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages/franka_gripper-2.0.2-py3.10.egg-info/PKG-INFO
+[14.814s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages/franka_gripper-2.0.2-py3.10.egg-info/SOURCES.txt
+[14.823s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages/franka_gripper-2.0.2-py3.10.egg-info/dependency_links.txt
+[14.831s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages/franka_gripper-2.0.2-py3.10.egg-info/top_level.txt
+[14.840s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages/franka_gripper/__init__.py
+[14.848s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/lib/franka_gripper/fake_gripper_state_publisher.py
+[14.857s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/ament_index/resource_index/package_run_dependencies/franka_gripper
+[14.865s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/ament_index/resource_index/parent_prefix_path/franka_gripper
+[14.874s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/environment/ament_prefix_path.sh
+[14.881s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/environment/ament_prefix_path.dsv
+[14.888s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/environment/path.sh
+[14.895s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/environment/path.dsv
+[14.902s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/local_setup.bash
+[14.909s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/local_setup.sh
+[14.916s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/local_setup.zsh
+[14.924s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/local_setup.dsv
+[14.930s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/package.dsv
+[14.938s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/ament_index/resource_index/packages/franka_gripper
+[14.946s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/ament_index/resource_index/rclcpp_components/franka_gripper
+[14.953s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/cmake/franka_gripperConfig.cmake
+[14.960s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/cmake/franka_gripperConfig-version.cmake
+[14.967s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_gripper/share/franka_gripper/package.xml
+[15.001s] Listing '/home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages/franka_gripper'...
+[15.001s] Compiling '/home/pnp/franka_ros2_ws/install/franka_gripper/local/lib/python3.10/dist-packages/franka_gripper/__init__.py'...
+[15.007s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_gripper' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/franka_gripper

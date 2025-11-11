@@ -1,0 +1,97 @@
+[0.024s] Invoking command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/integration_launch_testing:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/integration_launch_testing:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/integration_launch_testing/lib:${LD_LIBRARY_PATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[0.030s] UpdateCTestConfiguration  from :/home/pnp/franka_ros2_ws/build/integration_launch_testing/CTestConfiguration.ini
+[0.030s] Parse Config file:/home/pnp/franka_ros2_ws/build/integration_launch_testing/CTestConfiguration.ini
+[0.030s]    Site: pnp
+[0.030s]    Build name: (empty)
+[0.030s]  Add coverage exclude regular expressions.
+[0.030s] Create new tag: 20250819-0559 - Experimental
+[0.030s] UpdateCTestConfiguration  from :/home/pnp/franka_ros2_ws/build/integration_launch_testing/CTestConfiguration.ini
+[0.030s] Parse Config file:/home/pnp/franka_ros2_ws/build/integration_launch_testing/CTestConfiguration.ini
+[0.030s] Test project /home/pnp/franka_ros2_ws/build/integration_launch_testing
+[0.031s] Constructing a list of tests
+[0.031s] Done constructing a list of tests
+[0.031s] Updating test list for fixtures
+[0.031s] Added 0 tests to meet fixture requirements
+[0.032s] Checking test dependency graph...
+[0.032s] Checking test dependency graph end
+[0.032s] test 1
+[0.032s]     Start 1: copyright
+[0.032s] 
+[0.032s] 1: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/copyright.xunit.xml" "--package-name" "integration_launch_testing" "--output-file" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/ament_copyright/copyright.txt" "--command" "/opt/ros/humble/bin/ament_copyright" "--xunit-file" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/copyright.xunit.xml" "package.xml"
+[0.032s] 1: Test timeout computed to be: 200
+[0.076s] 1: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/integration_launch_testing':
+[0.076s] 1:  - /opt/ros/humble/bin/ament_copyright --xunit-file /home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/copyright.xunit.xml package.xml
+[0.143s] 1: No repository roots and files found
+[0.143s] 1: No problems found, checked 0 files
+[0.153s] 1: -- run_test.py: return code 0
+[0.153s] 1: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/copyright.xunit.xml'
+[0.161s] 1/5 Test #1: copyright ........................   Passed    0.13 sec
+[0.161s] test 2
+[0.161s]     Start 2: lint_cmake
+[0.161s] 
+[0.161s] 2: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/lint_cmake.xunit.xml" "--package-name" "integration_launch_testing" "--output-file" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/humble/bin/ament_lint_cmake" "--xunit-file" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/lint_cmake.xunit.xml" "CMakeLists.txt"
+[0.161s] 2: Test timeout computed to be: 60
+[0.215s] 2: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/integration_launch_testing':
+[0.215s] 2:  - /opt/ros/humble/bin/ament_lint_cmake --xunit-file /home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/lint_cmake.xunit.xml CMakeLists.txt
+[0.262s] 2: 
+[0.262s] 2: No problems found
+[0.269s] 2: -- run_test.py: return code 0
+[0.269s] 2: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/lint_cmake.xunit.xml'
+[0.275s] 2/5 Test #2: lint_cmake .......................   Passed    0.11 sec
+[0.275s] test 3
+[0.275s]     Start 3: flake8
+[0.275s] 
+[0.275s] 3: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/flake8.xunit.xml" "--package-name" "integration_launch_testing" "--output-file" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/ament_flake8/flake8.txt" "--command" "/opt/ros/humble/bin/ament_flake8" "--xunit-file" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/flake8.xunit.xml"
+[0.275s] 3: Test timeout computed to be: 60
+[0.309s] 3: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/integration_launch_testing':
+[0.309s] 3:  - /opt/ros/humble/bin/ament_flake8 --xunit-file /home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/flake8.xunit.xml
+[0.446s] 3: 
+[0.447s] 3: 2 files checked
+[0.447s] 3: No problems found
+[0.447s] 3: 
+[0.447s] 3: Checked files:
+[0.447s] 3: 
+[0.447s] 3: * ./test/test_franka_gripper_position.py
+[0.447s] 3: * ./test/test_move_to_start_example_controller.py
+[0.462s] 3: -- run_test.py: return code 0
+[0.462s] 3: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/flake8.xunit.xml'
+[0.469s] 3/5 Test #3: flake8 ...........................   Passed    0.19 sec
+[0.469s] test 4
+[0.470s]     Start 4: pep257
+[0.470s] 
+[0.470s] 4: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/pep257.xunit.xml" "--package-name" "integration_launch_testing" "--output-file" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/ament_pep257/pep257.txt" "--command" "/opt/ros/humble/bin/ament_pep257" "--xunit-file" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/pep257.xunit.xml"
+[0.470s] 4: Test timeout computed to be: 60
+[0.510s] 4: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/integration_launch_testing':
+[0.510s] 4:  - /opt/ros/humble/bin/ament_pep257 --xunit-file /home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/pep257.xunit.xml
+[0.589s] 4: checking ./test/test_franka_gripper_position.py
+[0.589s] 4: checking ./test/test_move_to_start_example_controller.py
+[0.589s] 4: No problems found
+[0.599s] 4: -- run_test.py: return code 0
+[0.599s] 4: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/pep257.xunit.xml'
+[0.605s] 4/5 Test #4: pep257 ...........................   Passed    0.14 sec
+[0.605s] test 5
+[0.605s]     Start 5: xmllint
+[0.605s] 
+[0.605s] 5: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/xmllint.xunit.xml" "--package-name" "integration_launch_testing" "--output-file" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/ament_xmllint/xmllint.txt" "--command" "/opt/ros/humble/bin/ament_xmllint" "--xunit-file" "/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/xmllint.xunit.xml"
+[0.605s] 5: Test timeout computed to be: 60
+[0.645s] 5: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/integration_launch_testing':
+[0.645s] 5:  - /opt/ros/humble/bin/ament_xmllint --xunit-file /home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/xmllint.xunit.xml
+[2.110s] 5: File 'package.xml' is valid
+[2.111s] 5: 
+[2.111s] 5: No problems found
+[2.117s] 5: -- run_test.py: return code 0
+[2.117s] 5: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/integration_launch_testing/test_results/integration_launch_testing/xmllint.xunit.xml'
+[2.122s] 5/5 Test #5: xmllint ..........................   Passed    1.52 sec
+[2.122s] 
+[2.122s] [0;32m100% tests passed[0;0m, 0 tests failed[0;0m out of 5
+[2.123s] 
+[2.123s] Label Time Summary:
+[2.123s] copyright     =   0.13 sec*proc (1 test)
+[2.123s] flake8        =   0.19 sec*proc (1 test)
+[2.123s] lint_cmake    =   0.11 sec*proc (1 test)
+[2.123s] linter        =   2.09 sec*proc (5 tests)
+[2.123s] pep257        =   0.14 sec*proc (1 test)
+[2.123s] xmllint       =   1.52 sec*proc (1 test)
+[2.123s] 
+[2.123s] Total Test time (real) =   2.09 sec
+[2.125s] Invoked command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/integration_launch_testing:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/integration_launch_testing:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/integration_launch_testing/lib:${LD_LIBRARY_PATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process

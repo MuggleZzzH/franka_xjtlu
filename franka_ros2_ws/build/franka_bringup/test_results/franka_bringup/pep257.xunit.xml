@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="franka_bringup.pep257"
+  tests="5"
+  errors="0"
+  failures="0"
+  time="0.013"
+>
+  <testcase
+    name="./launch/example.launch.py"
+    classname="franka_bringup.pep257"/>
+  <testcase
+    name="./launch/franka.launch.py"
+    classname="franka_bringup.pep257"/>
+  <testcase
+    name="./launch/joint_impedance_with_ik_example_controller.launch.py"
+    classname="franka_bringup.pep257"/>
+  <testcase
+    name="./utils/__init__.py"
+    classname="franka_bringup.pep257"/>
+  <testcase
+    name="./utils/launch_utils.py"
+    classname="franka_bringup.pep257"/>
+  <system-out>Checked files:
+* ./launch/example.launch.py
+* ./launch/franka.launch.py
+* ./launch/joint_impedance_with_ik_example_controller.launch.py
+* ./utils/__init__.py
+* ./utils/launch_utils.py</system-out>
+</testsuite>

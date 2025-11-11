@@ -1,0 +1,1 @@
+/home/pnp/franka_ros2_ws/build/franka_gripper/ament_cmake_core/franka_gripperConfig.cmake

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="franka_fr3_moveit_config.copyright"
+  tests="2"
+  errors="0"
+  failures="0"
+  time="0.029"
+>
+  <testcase
+    name="launch/move_group.launch.py"
+    classname="franka_fr3_moveit_config.copyright"/>
+  <testcase
+    name="launch/moveit.launch.py"
+    classname="franka_fr3_moveit_config.copyright"/>
+  <system-out>Checked files:
+* launch/move_group.launch.py
+* launch/moveit.launch.py</system-out>
+</testsuite>

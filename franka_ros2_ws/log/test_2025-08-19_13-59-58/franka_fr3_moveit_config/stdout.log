@@ -1,0 +1,94 @@
+UpdateCTestConfiguration  from :/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/CTestConfiguration.ini
+Parse Config file:/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/CTestConfiguration.ini
+   Site: pnp
+   Build name: (empty)
+ Add coverage exclude regular expressions.
+Create new tag: 20250819-0600 - Experimental
+UpdateCTestConfiguration  from :/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/CTestConfiguration.ini
+Parse Config file:/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/CTestConfiguration.ini
+Test project /home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: copyright
+
+1: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/copyright.xunit.xml" "--package-name" "franka_fr3_moveit_config" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/ament_copyright/copyright.txt" "--command" "/opt/ros/humble/bin/ament_copyright" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/copyright.xunit.xml"
+1: Test timeout computed to be: 200
+1: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_fr3_moveit_config':
+1:  - /opt/ros/humble/bin/ament_copyright --xunit-file /home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/copyright.xunit.xml
+1: No problems found, checked 2 files
+1: -- run_test.py: return code 0
+1: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/copyright.xunit.xml'
+1/5 Test #1: copyright ........................   Passed    0.13 sec
+test 2
+    Start 2: flake8
+
+2: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/flake8.xunit.xml" "--package-name" "franka_fr3_moveit_config" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/ament_flake8/flake8.txt" "--command" "/opt/ros/humble/bin/ament_flake8" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/flake8.xunit.xml"
+2: Test timeout computed to be: 60
+2: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_fr3_moveit_config':
+2:  - /opt/ros/humble/bin/ament_flake8 --xunit-file /home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/flake8.xunit.xml
+2: 
+2: 2 files checked
+2: No problems found
+2: 
+2: Checked files:
+2: 
+2: * ./launch/move_group.launch.py
+2: * ./launch/moveit.launch.py
+2: -- run_test.py: return code 0
+2: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/flake8.xunit.xml'
+2/5 Test #2: flake8 ...........................   Passed    0.20 sec
+test 3
+    Start 3: lint_cmake
+
+3: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/lint_cmake.xunit.xml" "--package-name" "franka_fr3_moveit_config" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/humble/bin/ament_lint_cmake" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/lint_cmake.xunit.xml"
+3: Test timeout computed to be: 60
+3: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_fr3_moveit_config':
+3:  - /opt/ros/humble/bin/ament_lint_cmake --xunit-file /home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/lint_cmake.xunit.xml
+3: 
+3: No problems found
+3: -- run_test.py: return code 0
+3: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/lint_cmake.xunit.xml'
+3/5 Test #3: lint_cmake .......................   Passed    0.12 sec
+test 4
+    Start 4: pep257
+
+4: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/pep257.xunit.xml" "--package-name" "franka_fr3_moveit_config" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/ament_pep257/pep257.txt" "--command" "/opt/ros/humble/bin/ament_pep257" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/pep257.xunit.xml"
+4: Test timeout computed to be: 60
+4: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_fr3_moveit_config':
+4:  - /opt/ros/humble/bin/ament_pep257 --xunit-file /home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/pep257.xunit.xml
+4: checking ./launch/move_group.launch.py
+4: checking ./launch/moveit.launch.py
+4: No problems found
+4: -- run_test.py: return code 0
+4: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/pep257.xunit.xml'
+4/5 Test #4: pep257 ...........................   Passed    0.19 sec
+test 5
+    Start 5: xmllint
+
+5: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/xmllint.xunit.xml" "--package-name" "franka_fr3_moveit_config" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/ament_xmllint/xmllint.txt" "--command" "/opt/ros/humble/bin/ament_xmllint" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/xmllint.xunit.xml"
+5: Test timeout computed to be: 60
+5: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_fr3_moveit_config':
+5:  - /opt/ros/humble/bin/ament_xmllint --xunit-file /home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/xmllint.xunit.xml
+5: File 'package.xml' is valid
+5: 
+5: No problems found
+5: -- run_test.py: return code 0
+5: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/xmllint.xunit.xml'
+5/5 Test #5: xmllint ..........................   Passed    1.88 sec
+
+[0;32m100% tests passed[0;0m, 0 tests failed[0;0m out of 5
+
+Label Time Summary:
+copyright     =   0.13 sec*proc (1 test)
+flake8        =   0.20 sec*proc (1 test)
+lint_cmake    =   0.12 sec*proc (1 test)
+linter        =   2.52 sec*proc (5 tests)
+pep257        =   0.19 sec*proc (1 test)
+xmllint       =   1.88 sec*proc (1 test)
+
+Total Test time (real) =   2.52 sec

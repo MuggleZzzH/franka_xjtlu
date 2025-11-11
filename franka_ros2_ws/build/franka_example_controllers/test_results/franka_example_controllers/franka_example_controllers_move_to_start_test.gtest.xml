@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="6" failures="0" disabled="0" errors="0" time="0.026" timestamp="2025-08-19T14:00:16" name="AllTests">
+  <testsuite name="MoveToStartExampleControllerTest" tests="6" failures="0" disabled="0" errors="0" time="0.022" timestamp="2025-08-19T14:00:16">
+    <testcase name="controller_gains_not_set_failure" status="run" result="completed" time="0.008" timestamp="2025-08-19T14:00:16" classname="franka_example_controllers.MoveToStartExampleControllerTest" />
+    <testcase name="contoller_gain_empty" status="run" result="completed" time="0.002" timestamp="2025-08-19T14:00:16" classname="franka_example_controllers.MoveToStartExampleControllerTest" />
+    <testcase name="contoller_damping_gain_empty" status="run" result="completed" time="0.004" timestamp="2025-08-19T14:00:16" classname="franka_example_controllers.MoveToStartExampleControllerTest" />
+    <testcase name="correct_controller_gains_success" status="run" result="completed" time="0.002" timestamp="2025-08-19T14:00:16" classname="franka_example_controllers.MoveToStartExampleControllerTest" />
+    <testcase name="correct_setup_on_activate_expect_success" status="run" result="completed" time="0.003" timestamp="2025-08-19T14:00:16" classname="franka_example_controllers.MoveToStartExampleControllerTest" />
+    <testcase name="correct_setup_on_update_expect_ok" status="run" result="completed" time="0.003" timestamp="2025-08-19T14:00:16" classname="franka_example_controllers.MoveToStartExampleControllerTest" />
+  </testsuite>
+</testsuites>

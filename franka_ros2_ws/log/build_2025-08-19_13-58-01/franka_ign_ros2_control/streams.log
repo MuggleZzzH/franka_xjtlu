@@ -1,0 +1,302 @@
+[0.008s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_ign_ros2_control': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/pnp/franka_ros2_ws/src/franka_gazebo/franka_ign_ros2_control -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control
+[0.050s] -- The C compiler identification is GNU 11.4.0
+[0.091s] -- The CXX compiler identification is GNU 11.4.0
+[0.097s] -- Detecting C compiler ABI info
+[0.146s] -- Detecting C compiler ABI info - done
+[0.154s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.154s] -- Detecting C compile features
+[0.154s] -- Detecting C compile features - done
+[0.157s] -- Detecting CXX compiler ABI info
+[0.213s] -- Detecting CXX compiler ABI info - done
+[0.221s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.221s] -- Detecting CXX compile features
+[0.221s] -- Detecting CXX compile features - done
+[0.224s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.330s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.378s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.405s] -- Found ament_index_cpp: 1.4.0 (/opt/ros/humble/share/ament_index_cpp/cmake)
+[0.407s] -- Found controller_manager: 2.51.0 (/opt/ros/humble/share/controller_manager/cmake)
+[0.451s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.456s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.464s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.476s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.487s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.623s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.625s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.644s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.688s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.691s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.701s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.703s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.708s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.716s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.721s] -- Looking for pthread.h
+[0.771s] -- Looking for pthread.h - found
+[0.771s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.822s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.823s] -- Found Threads: TRUE  
+[0.880s] -- Found yaml_cpp_vendor: 8.0.2 (/opt/ros/humble/share/yaml_cpp_vendor/cmake)
+[0.883s] -- Found franka_hardware: 2.0.2 (/home/pnp/franka_ros2_ws/install/franka_hardware/share/franka_hardware/cmake)
+[0.886s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[0.892s] -- Found kdl_parser: 2.6.4 (/opt/ros/humble/share/kdl_parser/cmake)
+[0.901s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.901s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.902s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.905s] -- Found tf2_geometry_msgs: 0.25.16 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[0.952s] -- Found tf2_eigen: 0.25.16 (/opt/ros/humble/share/tf2_eigen/cmake)
+[0.955s] -- Looking for ignition-gazebo6 -- found version 6.16.0
+[0.962s] -- Searching for dependencies of ignition-gazebo6
+[0.963s] -- Looking for sdformat12 -- found version 12.7.2
+[0.964s] -- Searching for dependencies of sdformat12
+[0.968s] -- Checking for module 'tinyxml2'
+[0.980s] --   Found tinyxml2, version 9.0.0
+[1.007s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.007s] -- Searching for dependencies of ignition-math6
+[1.010s] -- Looking for ignition-utils1 -- found version 1.5.1
+[1.010s] -- Searching for dependencies of ignition-utils1
+[1.012s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[1.012s] -- Searching for dependencies of ignition-plugin1
+[1.012s] -- Searching for <ignition-plugin1> component [loader]
+[1.013s] -- Looking for ignition-plugin1-loader -- found version 1.4.0
+[1.014s] -- Searching for dependencies of ignition-plugin1-loader
+[1.014s] -- Searching for <ignition-plugin1> component [register]
+[1.015s] -- Looking for ignition-plugin1-register -- found version 1.4.0
+[1.015s] -- Searching for dependencies of ignition-plugin1-register
+[1.017s] -- Looking for ignition-transport11 -- found version 11.4.1
+[1.017s] -- Searching for dependencies of ignition-transport11
+[1.032s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[1.039s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[1.043s] -- Checking for module 'libzmq >= 4'
+[1.054s] --   Found libzmq , version 4.3.4
+[1.086s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[1.091s] -- Checking for module 'uuid'
+[1.103s] --   Found uuid, version 2.37.2
+[1.131s] -- Found UUID: TRUE  
+[1.132s] -- Looking for ignition-utils1 -- found version 1.5.1
+[1.132s] -- Searching for dependencies of ignition-utils1
+[1.132s] -- Searching for <ignition-utils1> component [cli]
+[1.136s] -- Looking for ignition-utils1-cli -- found version 1.5.1
+[1.137s] -- Searching for dependencies of ignition-utils1-cli
+[1.138s] -- Looking for ignition-msgs8 -- found version 8.7.0
+[1.139s] -- Searching for dependencies of ignition-msgs8
+[1.159s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[1.159s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.167s] -- Searching for <ignition-transport11> component [log]
+[1.169s] -- Looking for ignition-transport11-log -- found version 11.4.1
+[1.169s] -- Searching for dependencies of ignition-transport11-log
+[1.170s] -- Searching for <ignition-transport11> component [parameters]
+[1.171s] -- Looking for ignition-transport11-parameters -- found version 11.4.1
+[1.172s] -- Searching for dependencies of ignition-transport11-parameters
+[1.172s] -- Looking for ignition-msgs8 -- found version 8.7.0
+[1.174s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.174s] -- Searching for dependencies of ignition-common4
+[1.175s] -- Looking for dlfcn.h - found
+[1.176s] -- Looking for libdl - found
+[1.177s] -- Found DL: TRUE  
+[1.184s] -- Searching for <ignition-common4> component [profiler]
+[1.186s] -- Looking for ignition-common4-profiler -- found version 4.7.0
+[1.187s] -- Searching for dependencies of ignition-common4-profiler
+[1.187s] -- Searching for <ignition-common4> component [events]
+[1.190s] -- Looking for ignition-common4-events -- found version 4.7.0
+[1.190s] -- Searching for dependencies of ignition-common4-events
+[1.190s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.191s] -- Searching for <ignition-common4> component [av]
+[1.194s] -- Looking for ignition-common4-av -- found version 4.7.0
+[1.194s] -- Searching for dependencies of ignition-common4-av
+[1.201s] -- Checking for module 'libswscale'
+[1.213s] --   Found libswscale, version 5.9.100
+[1.250s] -- Found SWSCALE: TRUE  
+[1.255s] -- Checking for module 'libavdevice >= 56.4.100'
+[1.271s] --   Found libavdevice , version 58.13.100
+[1.305s] -- Found AVDEVICE: TRUE (Required is at least version "56.4.100") 
+[1.310s] -- Checking for module 'libavformat'
+[1.324s] --   Found libavformat, version 58.76.100
+[1.366s] -- Found AVFORMAT: TRUE  
+[1.371s] -- Checking for module 'libavcodec'
+[1.384s] --   Found libavcodec, version 58.134.100
+[1.425s] -- Found AVCODEC: TRUE  
+[1.431s] -- Checking for module 'libavutil'
+[1.448s] --   Found libavutil, version 56.70.100
+[1.491s] -- Found AVUTIL: TRUE  
+[1.495s] -- Looking for ignition-fuel_tools7 -- found version 7.3.0
+[1.495s] -- Searching for dependencies of ignition-fuel_tools7
+[1.589s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[1.602s] -- Checking for module 'jsoncpp'
+[1.617s] --   Found jsoncpp, version 1.9.5
+[1.655s] -- Found JSONCPP: TRUE  
+[1.662s] -- Checking for module 'libzip'
+[1.680s] --   Found libzip, version 1.7.3
+[1.718s] -- Found ZIP: TRUE  
+[1.718s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.719s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.719s] -- Looking for ignition-msgs8 -- found version 8.7.0
+[1.721s] -- Looking for ignition-gui6 -- found version 6.8.0
+[1.722s] -- Searching for dependencies of ignition-gui6
+[1.743s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.743s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.744s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[1.744s] -- Looking for ignition-transport11 -- found version 11.4.1
+[1.746s] -- Looking for ignition-rendering6 -- found version 6.6.3
+[1.747s] -- Searching for dependencies of ignition-rendering6
+[1.747s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.747s] -- Searching for dependencies of ignition-math6
+[1.747s] -- Searching for <ignition-math6> component [eigen3]
+[1.749s] -- Looking for ignition-math6-eigen3 -- found version 6.15.1
+[1.750s] -- Searching for dependencies of ignition-math6-eigen3
+[1.752s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.753s] -- Searching for dependencies of ignition-common4
+[1.753s] -- Looking for dlfcn.h - found
+[1.753s] -- Looking for libdl - found
+[1.761s] -- Searching for <ignition-common4> component [graphics]
+[1.763s] -- Looking for ignition-common4-graphics -- found version 4.7.0
+[1.763s] -- Searching for dependencies of ignition-common4-graphics
+[1.764s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.764s] -- Looking for ignition-utils1 -- found version 1.5.1
+[1.764s] -- Searching for <ignition-common4> component [events]
+[1.765s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[1.766s] -- Searching for dependencies of ignition-plugin1
+[1.766s] -- Searching for <ignition-plugin1> component [all]
+[1.767s] -- Looking for all libraries of ignition-plugin1 -- found version 1.4.0
+[1.768s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[1.770s] -- Looking for ignition-msgs8 -- found version 8.7.0
+[1.807s] -- Looking for ignition-physics5 -- found version 5.3.2
+[1.808s] -- Searching for dependencies of ignition-physics5
+[1.808s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.809s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[1.810s] -- Looking for ignition-utils1 -- found version 1.5.1
+[1.811s] -- Searching for <ignition-physics5> component [heightmap]
+[1.814s] -- Looking for ignition-physics5-heightmap -- found version 5.3.2
+[1.814s] -- Searching for dependencies of ignition-physics5-heightmap
+[1.815s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.815s] -- Searching for <ignition-physics5> component [mesh]
+[1.818s] -- Looking for ignition-physics5-mesh -- found version 5.3.2
+[1.819s] -- Searching for dependencies of ignition-physics5-mesh
+[1.819s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.820s] -- Searching for <ignition-physics5> component [sdf]
+[1.822s] -- Looking for ignition-physics5-sdf -- found version 5.3.2
+[1.823s] -- Searching for dependencies of ignition-physics5-sdf
+[1.823s] -- Looking for sdformat12 -- found version 12.7.2
+[1.828s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[1.829s] -- Searching for dependencies of ignition-sensors6
+[1.850s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[1.851s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.852s] -- Looking for ignition-common4 -- found version 4.7.0
+[1.853s] -- Looking for ignition-transport11 -- found version 11.4.1
+[1.853s] -- Looking for ignition-rendering6 -- found version 6.6.3
+[1.854s] -- Looking for ignition-msgs8 -- found version 8.7.0
+[1.854s] -- Looking for sdformat12 -- found version 12.7.2
+[1.855s] -- Searching for <ignition-sensors6> component [air_pressure]
+[1.858s] -- Looking for ignition-sensors6-air_pressure -- found version 6.8.0
+[1.858s] -- Searching for dependencies of ignition-sensors6-air_pressure
+[1.859s] -- Searching for <ignition-sensors6> component [altimeter]
+[1.862s] -- Looking for ignition-sensors6-altimeter -- found version 6.8.0
+[1.862s] -- Searching for dependencies of ignition-sensors6-altimeter
+[1.863s] -- Searching for <ignition-sensors6> component [imu]
+[1.865s] -- Looking for ignition-sensors6-imu -- found version 6.8.0
+[1.866s] -- Searching for dependencies of ignition-sensors6-imu
+[1.867s] -- Searching for <ignition-sensors6> component [force_torque]
+[1.870s] -- Looking for ignition-sensors6-force_torque -- found version 6.8.0
+[1.870s] -- Searching for dependencies of ignition-sensors6-force_torque
+[1.871s] -- Searching for <ignition-sensors6> component [logical_camera]
+[1.874s] -- Looking for ignition-sensors6-logical_camera -- found version 6.8.0
+[1.874s] -- Searching for dependencies of ignition-sensors6-logical_camera
+[1.875s] -- Searching for <ignition-sensors6> component [magnetometer]
+[1.877s] -- Looking for ignition-sensors6-magnetometer -- found version 6.8.0
+[1.878s] -- Searching for dependencies of ignition-sensors6-magnetometer
+[1.879s] -- Searching for <ignition-sensors6> component [navsat]
+[1.881s] -- Looking for ignition-sensors6-navsat -- found version 6.8.0
+[1.882s] -- Searching for dependencies of ignition-sensors6-navsat
+[1.883s] -- Searching for <ignition-sensors6> component [rendering]
+[1.885s] -- Looking for ignition-sensors6-rendering -- found version 6.8.0
+[1.886s] -- Searching for dependencies of ignition-sensors6-rendering
+[1.886s] -- Searching for <ignition-sensors6> component [lidar]
+[1.889s] -- Looking for ignition-sensors6-lidar -- found version 6.8.0
+[1.890s] -- Searching for dependencies of ignition-sensors6-lidar
+[1.890s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[1.891s] -- Searching for <ignition-sensors6> component [gpu_lidar]
+[1.893s] -- Looking for ignition-sensors6-gpu_lidar -- found version 6.8.0
+[1.894s] -- Searching for dependencies of ignition-sensors6-gpu_lidar
+[1.894s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[1.895s] -- Searching for <ignition-sensors6> component [camera]
+[1.898s] -- Looking for ignition-sensors6-camera -- found version 6.8.0
+[1.898s] -- Searching for dependencies of ignition-sensors6-camera
+[1.899s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[1.899s] -- Searching for <ignition-sensors6> component [boundingbox_camera]
+[1.902s] -- Looking for ignition-sensors6-boundingbox_camera -- found version 6.8.0
+[1.903s] -- Searching for dependencies of ignition-sensors6-boundingbox_camera
+[1.903s] -- Searching for <ignition-sensors6> component [segmentation_camera]
+[1.906s] -- Looking for ignition-sensors6-segmentation_camera -- found version 6.8.0
+[1.906s] -- Searching for dependencies of ignition-sensors6-segmentation_camera
+[1.907s] -- Searching for <ignition-sensors6> component [depth_camera]
+[1.910s] -- Looking for ignition-sensors6-depth_camera -- found version 6.8.0
+[1.910s] -- Searching for dependencies of ignition-sensors6-depth_camera
+[1.911s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[1.911s] -- Searching for <ignition-sensors6> component [rgbd_camera]
+[1.914s] -- Looking for ignition-sensors6-rgbd_camera -- found version 6.8.0
+[1.915s] -- Searching for dependencies of ignition-sensors6-rgbd_camera
+[1.915s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[1.916s] -- Searching for <ignition-sensors6> component [thermal_camera]
+[1.919s] -- Looking for ignition-sensors6-thermal_camera -- found version 6.8.0
+[1.919s] -- Searching for dependencies of ignition-sensors6-thermal_camera
+[1.920s] -- Looking for ignition-sensors6 -- found version 6.8.0
+[1.921s] -- Looking for ignition-rendering6 -- found version 6.6.3
+[1.921s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.924s] -- Looking for ignition-utils1 -- found version 1.5.1
+[1.947s] -- Compiling against Ignition Fortress
+[1.947s] -- Looking for ignition-plugin1 -- found version 1.4.0
+[2.013s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.127s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.128s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.128s] -- Configured cppcheck include dirs: /home/pnp/franka_ros2_ws/src/franka_gazebo/franka_ign_ros2_control/include
+[2.128s] -- Configured cppcheck exclude dirs and/or files: 
+[2.129s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.129s] -- Configured cpplint exclude dirs and/or files: 
+[2.130s] -- Added test 'lint_cmake' to check CMake code style
+[2.130s] -- Added test 'uncrustify' to check C / C++ code style
+[2.130s] -- Configured uncrustify additional arguments: 
+[2.131s] -- Added test 'xmllint' to check XML markup files
+[2.133s] -- Configuring done
+[2.196s] -- Generating done
+[2.209s] -- Build files have been written to: /home/pnp/franka_ros2_ws/build/franka_ign_ros2_control
+[2.234s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_ign_ros2_control' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/pnp/franka_ros2_ws/src/franka_gazebo/franka_ign_ros2_control -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pnp/franka_ros2_ws/install/franka_ign_ros2_control
+[2.236s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_ign_ros2_control': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/franka_ign_ros2_control -- -j12 -l12
+[2.286s] [ 16%] [32mBuilding CXX object CMakeFiles/ign_hardware_plugins.dir/src/ign_system.cpp.o[0m
+[2.286s] [ 33%] [32mBuilding CXX object CMakeFiles/ign_hardware_plugins.dir/src/model_kdl.cpp.o[0m
+[2.286s] [ 50%] [32mBuilding CXX object CMakeFiles/franka_ign_ros2_control-system.dir/src/model_kdl.cpp.o[0m
+[2.293s] [ 66%] [32mBuilding CXX object CMakeFiles/franka_ign_ros2_control-system.dir/src/ign_ros2_control_plugin.cpp.o[0m
+[17.099s] [ 83%] [32m[1mLinking CXX shared library libign_hardware_plugins.so[0m
+[17.681s] [ 83%] Built target ign_hardware_plugins
+[21.000s] [100%] [32m[1mLinking CXX shared library libfranka_ign_ros2_control-system.so[0m
+[21.907s] [100%] Built target franka_ign_ros2_control-system
+[21.945s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_ign_ros2_control' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/franka_ign_ros2_control -- -j12 -l12
+[21.953s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_ign_ros2_control': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/franka_ign_ros2_control
+[21.965s] -- Install configuration: "Release"
+[21.969s] -- Execute custom install script
+[21.973s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/lib/libign_hardware_plugins.so
+[22.000s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/include/ign_ros2_control/ign_ros2_control_plugin.hpp
+[22.024s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/include/ign_ros2_control/ign_system.hpp
+[22.046s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/include/ign_ros2_control/ign_system_interface.hpp
+[22.069s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/include/ign_ros2_control/model_kdl.h
+[22.080s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/environment/library_path.sh
+[22.092s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/environment/library_path.dsv
+[22.103s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/lib/libfranka_ign_ros2_control-system.so
+[22.115s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control//ign_hardware_plugins.xml
+[22.151s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/ament_index/resource_index/package_run_dependencies/franka_ign_ros2_control
+[22.178s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/ament_index/resource_index/parent_prefix_path/franka_ign_ros2_control
+[22.204s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/environment/ament_prefix_path.sh
+[22.228s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/environment/ament_prefix_path.dsv
+[22.256s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/environment/path.sh
+[22.281s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/environment/path.dsv
+[22.308s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/local_setup.bash
+[22.331s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/local_setup.sh
+[22.356s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/local_setup.zsh
+[22.380s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/local_setup.dsv
+[22.406s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/package.dsv
+[22.433s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/ament_index/resource_index/packages/franka_ign_ros2_control
+[22.466s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/ament_index/resource_index/franka_ign_ros2_control__pluginlib__plugin/franka_ign_ros2_control
+[22.490s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/cmake/ament_cmake_export_include_directories-extras.cmake
+[22.506s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/cmake/ament_cmake_export_libraries-extras.cmake
+[22.517s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/cmake/franka_ign_ros2_controlConfig.cmake
+[22.540s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/cmake/franka_ign_ros2_controlConfig-version.cmake
+[22.563s] -- Symlinking: /home/pnp/franka_ros2_ws/install/franka_ign_ros2_control/share/franka_ign_ros2_control/package.xml
+[22.602s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_ign_ros2_control' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/opt/openrobots:/opt/openrobots:/opt/ros/humble LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/franka_ign_ros2_control

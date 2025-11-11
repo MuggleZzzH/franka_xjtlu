@@ -1,0 +1,4 @@
+Invoking command in '/home/pnp/franka_ros2_ws/build/franka_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/franka_description -- -j12 -l12
+Invoked command in '/home/pnp/franka_ros2_ws/build/franka_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/franka_description -- -j12 -l12
+Invoking command in '/home/pnp/franka_ros2_ws/build/franka_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/franka_description
+Invoked command in '/home/pnp/franka_ros2_ws/build/franka_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/franka_description

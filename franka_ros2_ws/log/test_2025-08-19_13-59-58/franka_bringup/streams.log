@@ -1,0 +1,102 @@
+[0.022s] Invoking command in '/home/pnp/franka_ros2_ws/build/franka_bringup': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_bringup:/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_bringup:/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/lib:/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[0.026s] UpdateCTestConfiguration  from :/home/pnp/franka_ros2_ws/build/franka_bringup/CTestConfiguration.ini
+[0.026s] Parse Config file:/home/pnp/franka_ros2_ws/build/franka_bringup/CTestConfiguration.ini
+[0.026s]    Site: pnp
+[0.026s]    Build name: (empty)
+[0.026s]  Add coverage exclude regular expressions.
+[0.026s] Create new tag: 20250819-0600 - Experimental
+[0.026s] UpdateCTestConfiguration  from :/home/pnp/franka_ros2_ws/build/franka_bringup/CTestConfiguration.ini
+[0.026s] Parse Config file:/home/pnp/franka_ros2_ws/build/franka_bringup/CTestConfiguration.ini
+[0.026s] Test project /home/pnp/franka_ros2_ws/build/franka_bringup
+[0.026s] Constructing a list of tests
+[0.027s] Done constructing a list of tests
+[0.027s] Updating test list for fixtures
+[0.027s] Added 0 tests to meet fixture requirements
+[0.027s] Checking test dependency graph...
+[0.027s] Checking test dependency graph end
+[0.027s] test 1
+[0.027s]     Start 1: copyright
+[0.027s] 
+[0.027s] 1: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/copyright.xunit.xml" "--package-name" "franka_bringup" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_bringup/ament_copyright/copyright.txt" "--command" "/opt/ros/humble/bin/ament_copyright" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/copyright.xunit.xml"
+[0.027s] 1: Test timeout computed to be: 200
+[0.062s] 1: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_bringup':
+[0.063s] 1:  - /opt/ros/humble/bin/ament_copyright --xunit-file /home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/copyright.xunit.xml
+[0.176s] 1: No problems found, checked 5 files
+[0.182s] 1: -- run_test.py: return code 0
+[0.182s] 1: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/copyright.xunit.xml'
+[0.187s] 1/5 Test #1: copyright ........................   Passed    0.16 sec
+[0.187s] test 2
+[0.187s]     Start 2: flake8
+[0.187s] 
+[0.187s] 2: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/flake8.xunit.xml" "--package-name" "franka_bringup" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_bringup/ament_flake8/flake8.txt" "--command" "/opt/ros/humble/bin/ament_flake8" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/flake8.xunit.xml"
+[0.187s] 2: Test timeout computed to be: 60
+[0.220s] 2: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_bringup':
+[0.220s] 2:  - /opt/ros/humble/bin/ament_flake8 --xunit-file /home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/flake8.xunit.xml
+[0.334s] 2: 
+[0.334s] 2: 5 files checked
+[0.334s] 2: No problems found
+[0.334s] 2: 
+[0.334s] 2: Checked files:
+[0.334s] 2: 
+[0.334s] 2: * ./utils/__init__.py
+[0.334s] 2: * ./utils/launch_utils.py
+[0.334s] 2: * ./launch/example.launch.py
+[0.334s] 2: * ./launch/franka.launch.py
+[0.334s] 2: * ./launch/joint_impedance_with_ik_example_controller.launch.py
+[0.345s] 2: -- run_test.py: return code 0
+[0.345s] 2: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/flake8.xunit.xml'
+[0.350s] 2/5 Test #2: flake8 ...........................   Passed    0.16 sec
+[0.351s] test 3
+[0.351s]     Start 3: lint_cmake
+[0.351s] 
+[0.351s] 3: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/lint_cmake.xunit.xml" "--package-name" "franka_bringup" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_bringup/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/humble/bin/ament_lint_cmake" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/lint_cmake.xunit.xml"
+[0.351s] 3: Test timeout computed to be: 60
+[0.384s] 3: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_bringup':
+[0.384s] 3:  - /opt/ros/humble/bin/ament_lint_cmake --xunit-file /home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/lint_cmake.xunit.xml
+[0.421s] 3: 
+[0.421s] 3: No problems found
+[0.426s] 3: -- run_test.py: return code 0
+[0.426s] 3: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/lint_cmake.xunit.xml'
+[0.431s] 3/5 Test #3: lint_cmake .......................   Passed    0.08 sec
+[0.432s] test 4
+[0.432s]     Start 4: pep257
+[0.432s] 
+[0.432s] 4: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/pep257.xunit.xml" "--package-name" "franka_bringup" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_bringup/ament_pep257/pep257.txt" "--command" "/opt/ros/humble/bin/ament_pep257" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/pep257.xunit.xml"
+[0.432s] 4: Test timeout computed to be: 60
+[0.463s] 4: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_bringup':
+[0.463s] 4:  - /opt/ros/humble/bin/ament_pep257 --xunit-file /home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/pep257.xunit.xml
+[0.531s] 4: checking ./launch/example.launch.py
+[0.532s] 4: checking ./launch/franka.launch.py
+[0.532s] 4: checking ./launch/joint_impedance_with_ik_example_controller.launch.py
+[0.532s] 4: checking ./utils/__init__.py
+[0.532s] 4: checking ./utils/launch_utils.py
+[0.532s] 4: No problems found
+[0.540s] 4: -- run_test.py: return code 0
+[0.540s] 4: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/pep257.xunit.xml'
+[0.545s] 4/5 Test #4: pep257 ...........................   Passed    0.11 sec
+[0.545s] test 5
+[0.545s]     Start 5: xmllint
+[0.545s] 
+[0.545s] 5: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/xmllint.xunit.xml" "--package-name" "franka_bringup" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_bringup/ament_xmllint/xmllint.txt" "--command" "/opt/ros/humble/bin/ament_xmllint" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/xmllint.xunit.xml"
+[0.545s] 5: Test timeout computed to be: 60
+[0.578s] 5: -- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_bringup':
+[0.578s] 5:  - /opt/ros/humble/bin/ament_xmllint --xunit-file /home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/xmllint.xunit.xml
+[1.382s] 5: File 'package.xml' is valid
+[1.382s] 5: 
+[1.382s] 5: No problems found
+[1.388s] 5: -- run_test.py: return code 0
+[1.388s] 5: -- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/xmllint.xunit.xml'
+[1.393s] 5/5 Test #5: xmllint ..........................   Passed    0.85 sec
+[1.394s] 
+[1.394s] [0;32m100% tests passed[0;0m, 0 tests failed[0;0m out of 5
+[1.394s] 
+[1.394s] Label Time Summary:
+[1.394s] copyright     =   0.16 sec*proc (1 test)
+[1.394s] flake8        =   0.16 sec*proc (1 test)
+[1.394s] lint_cmake    =   0.08 sec*proc (1 test)
+[1.394s] linter        =   1.37 sec*proc (5 tests)
+[1.394s] pep257        =   0.11 sec*proc (1 test)
+[1.394s] xmllint       =   0.85 sec*proc (1 test)
+[1.394s] 
+[1.394s] Total Test time (real) =   1.37 sec
+[1.396s] Invoked command in '/home/pnp/franka_ros2_ws/build/franka_bringup' returned '0': AMENT_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_bringup:/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pnp/franka_ros2_ws/install/franka_bringup:/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster:/home/pnp/franka_ros2_ws/install/franka_semantic_components:/home/pnp/franka_ros2_ws/install/franka_hardware:/home/pnp/franka_ros2_ws/install/franka_msgs:/home/pnp/franka_ros2_ws/install/franka_description:/opt/openrobots:/opt/openrobots LD_LIBRARY_PATH=/home/pnp/franka_ros2_ws/install/franka_robot_state_broadcaster/lib:/home/pnp/franka_ros2_ws/install/franka_semantic_components/lib:/home/pnp/franka_ros2_ws/install/franka_hardware/lib:/home/pnp/franka_ros2_ws/install/franka_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pnp/franka_ros2_ws/install/franka_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process

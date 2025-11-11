@@ -1,0 +1,1 @@
+/home/pnp/franka_ros2_ws/src/franka_gazebo/franka_gazebo_bringup/launch/visualize_franka_robot.launch.py

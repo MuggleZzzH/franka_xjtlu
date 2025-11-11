@@ -1,0 +1,13 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_bringup':
+ - /opt/ros/humble/bin/ament_pep257 --xunit-file /home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/pep257.xunit.xml
+
+checking ./launch/example.launch.py
+checking ./launch/franka.launch.py
+checking ./launch/joint_impedance_with_ik_example_controller.launch.py
+checking ./utils/__init__.py
+checking ./utils/launch_utils.py
+No problems found
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_bringup/test_results/franka_bringup/pep257.xunit.xml'

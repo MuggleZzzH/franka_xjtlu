@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.024" timestamp="2025-08-19T14:00:13" name="AllTests">
+  <testsuite name="TestLoadFrankaRobotStateBroadcaster" tests="1" failures="0" disabled="0" errors="0" time="0.024" timestamp="2025-08-19T14:00:13">
+    <testcase name="load_controller" status="run" result="completed" time="0.024" timestamp="2025-08-19T14:00:13" classname="franka_robot_state_broadcaster.TestLoadFrankaRobotStateBroadcaster" />
+  </testsuite>
+</testsuites>

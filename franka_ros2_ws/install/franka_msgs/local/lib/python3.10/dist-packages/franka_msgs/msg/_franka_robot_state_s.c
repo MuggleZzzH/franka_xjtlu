@@ -1,0 +1,1 @@
+/home/pnp/franka_ros2_ws/build/franka_msgs/rosidl_generator_py/franka_msgs/msg/_franka_robot_state_s.c

@@ -1,0 +1,462 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/build/franka_hardware/test':
+ - /home/pnp/franka_ros2_ws/build/franka_hardware/test/franka_hardware_test --gtest_output=xml:/home/pnp/franka_ros2_ws/build/franka_hardware/test_results/franka_hardware/franka_hardware_test.gtest.xml
+
+[==========] Running 51 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 27 tests from FrankaHardwareInterfaceTest
+[ RUN      ] FrankaHardwareInterfaceTest.givenUnsupportedURDFVersion_thenReturnError
+[INFO] [1755583202.317470753] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583202.330813600] [service_server]: Service started
+[INFO] [1755583202.433822476] [action_server]: Action server started
+[INFO] [1755583202.436958885] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 1.1.0
+[FATAL] [1755583202.436989790] [FrankaHardwareInterface]: [1;31mUnsupported major version of the Franka ros2_control interface. Expected major version -28447400, got 1151251344. Please update your URDF (aka franka_description).[0m
+[       OK ] FrankaHardwareInterfaceTest.givenUnsupportedURDFVersion_thenReturnError (123 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.givenFR3ComponentInfo_whenOnInitCalled_expectSuccess
+[INFO] [1755583202.440680581] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583202.442935341] [service_server]: Service started
+[INFO] [1755583202.544340866] [action_server]: Action server started
+[INFO] [1755583202.544573927] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[WARN] [1755583202.544601459] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1755583202.546002005] [service_server]: Service started
+[WARN] [1755583202.649112175] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1755583202.650199501] [action_server]: Action server started
+[       OK ] FrankaHardwareInterfaceTest.givenFR3ComponentInfo_whenOnInitCalled_expectSuccess (214 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.givenFR3CommandInterfaces_thenNumberIsSetupCorrectly
+[INFO] [1755583202.654226496] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583202.656362306] [service_server]: Service started
+[INFO] [1755583202.757834223] [action_server]: Action server started
+[INFO] [1755583202.757873722] [FrankaHardwareInterface]: Register joint-based command interfaces
+[INFO] [1755583202.757877349] [FrankaHardwareInterface]: Registering command interface: fr3_joint1 for command interface position with index 0
+[INFO] [1755583202.757881037] [FrankaHardwareInterface]: Registering command interface: fr3_joint1 for command interface velocity with index 0
+[INFO] [1755583202.757882887] [FrankaHardwareInterface]: Registering command interface: fr3_joint1 for command interface effort with index 0
+[INFO] [1755583202.757884986] [FrankaHardwareInterface]: Registering command interface: fr3_joint2 for command interface position with index 1
+[INFO] [1755583202.757886968] [FrankaHardwareInterface]: Registering command interface: fr3_joint2 for command interface velocity with index 1
+[INFO] [1755583202.757888844] [FrankaHardwareInterface]: Registering command interface: fr3_joint2 for command interface effort with index 1
+[INFO] [1755583202.757891082] [FrankaHardwareInterface]: Registering command interface: fr3_joint3 for command interface position with index 2
+[INFO] [1755583202.757897684] [FrankaHardwareInterface]: Registering command interface: fr3_joint3 for command interface velocity with index 2
+[INFO] [1755583202.757900237] [FrankaHardwareInterface]: Registering command interface: fr3_joint3 for command interface effort with index 2
+[INFO] [1755583202.757902696] [FrankaHardwareInterface]: Registering command interface: fr3_joint4 for command interface position with index 3
+[INFO] [1755583202.757905132] [FrankaHardwareInterface]: Registering command interface: fr3_joint4 for command interface velocity with index 3
+[INFO] [1755583202.757907773] [FrankaHardwareInterface]: Registering command interface: fr3_joint4 for command interface effort with index 3
+[INFO] [1755583202.757931374] [FrankaHardwareInterface]: Registering command interface: fr3_joint5 for command interface position with index 4
+[INFO] [1755583202.757941803] [FrankaHardwareInterface]: Registering command interface: fr3_joint5 for command interface velocity with index 4
+[INFO] [1755583202.757967845] [FrankaHardwareInterface]: Registering command interface: fr3_joint5 for command interface effort with index 4
+[INFO] [1755583202.757974205] [FrankaHardwareInterface]: Registering command interface: fr3_joint6 for command interface position with index 5
+[INFO] [1755583202.757977487] [FrankaHardwareInterface]: Registering command interface: fr3_joint6 for command interface velocity with index 5
+[INFO] [1755583202.757980584] [FrankaHardwareInterface]: Registering command interface: fr3_joint6 for command interface effort with index 5
+[INFO] [1755583202.757983880] [FrankaHardwareInterface]: Registering command interface: fr3_joint7 for command interface position with index 6
+[INFO] [1755583202.757991902] [FrankaHardwareInterface]: Registering command interface: fr3_joint7 for command interface velocity with index 6
+[INFO] [1755583202.757995131] [FrankaHardwareInterface]: Registering command interface: fr3_joint7 for command interface effort with index 6
+[INFO] [1755583202.757998374] [FrankaHardwareInterface]: Register general purpose command interfaces
+[INFO] [1755583202.758006574] [FrankaHardwareInterface]: Registering command interface: vx for command interface cartesian_velocity with index 0
+[INFO] [1755583202.758011223] [FrankaHardwareInterface]: Registering command interface: vy for command interface cartesian_velocity with index 1
+[INFO] [1755583202.758015202] [FrankaHardwareInterface]: Registering command interface: vz for command interface cartesian_velocity with index 2
+[INFO] [1755583202.758019078] [FrankaHardwareInterface]: Registering command interface: wx for command interface cartesian_velocity with index 3
+[INFO] [1755583202.758022673] [FrankaHardwareInterface]: Registering command interface: wy for command interface cartesian_velocity with index 4
+[INFO] [1755583202.758038901] [FrankaHardwareInterface]: Registering command interface: wz for command interface cartesian_velocity with index 5
+[INFO] [1755583202.758042706] [FrankaHardwareInterface]: Registering command interface: 0 for command interface cartesian_pose_command with index 0
+[INFO] [1755583202.758047654] [FrankaHardwareInterface]: Registering command interface: 1 for command interface cartesian_pose_command with index 1
+[INFO] [1755583202.758051430] [FrankaHardwareInterface]: Registering command interface: 2 for command interface cartesian_pose_command with index 2
+[INFO] [1755583202.758055197] [FrankaHardwareInterface]: Registering command interface: 3 for command interface cartesian_pose_command with index 3
+[INFO] [1755583202.758058745] [FrankaHardwareInterface]: Registering command interface: 4 for command interface cartesian_pose_command with index 4
+[INFO] [1755583202.758064174] [FrankaHardwareInterface]: Registering command interface: 5 for command interface cartesian_pose_command with index 5
+[INFO] [1755583202.758067399] [FrankaHardwareInterface]: Registering command interface: 6 for command interface cartesian_pose_command with index 6
+[INFO] [1755583202.758070949] [FrankaHardwareInterface]: Registering command interface: 7 for command interface cartesian_pose_command with index 7
+[INFO] [1755583202.758074199] [FrankaHardwareInterface]: Registering command interface: 8 for command interface cartesian_pose_command with index 8
+[INFO] [1755583202.758077388] [FrankaHardwareInterface]: Registering command interface: 9 for command interface cartesian_pose_command with index 9
+[INFO] [1755583202.758080721] [FrankaHardwareInterface]: Registering command interface: 10 for command interface cartesian_pose_command with index 10
+[INFO] [1755583202.758083927] [FrankaHardwareInterface]: Registering command interface: 11 for command interface cartesian_pose_command with index 11
+[INFO] [1755583202.758087245] [FrankaHardwareInterface]: Registering command interface: 12 for command interface cartesian_pose_command with index 12
+[INFO] [1755583202.758090467] [FrankaHardwareInterface]: Registering command interface: 13 for command interface cartesian_pose_command with index 13
+[INFO] [1755583202.758099292] [FrankaHardwareInterface]: Registering command interface: 14 for command interface cartesian_pose_command with index 14
+[INFO] [1755583202.758103610] [FrankaHardwareInterface]: Registering command interface: 15 for command interface cartesian_pose_command with index 15
+[INFO] [1755583202.758110037] [FrankaHardwareInterface]: Registering command interface: joint_3_position for command interface elbow_command with index 0
+[INFO] [1755583202.758113518] [FrankaHardwareInterface]: Registering command interface: joint_4_sign for command interface elbow_command with index 1
+[       OK ] FrankaHardwareInterfaceTest.givenFR3CommandInterfaces_thenNumberIsSetupCorrectly (107 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.givenThatTheRobotInterfacesSet_whenReadCalled_returnOk
+[INFO] [1755583202.761336247] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583202.764541954] [service_server]: Service started
+[INFO] [1755583202.866023142] [action_server]: Action server started
+[       OK ] FrankaHardwareInterfaceTest.givenThatTheRobotInterfacesSet_whenReadCalled_returnOk (108 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.givenThatTheRobotInterfacesAreSet_whenCallExportState_returnZeroValuesAndCorrectInterfaceNames
+[INFO] [1755583202.869450359] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583202.871814065] [service_server]: Service started
+[INFO] [1755583202.973901073] [action_server]: Action server started
+[       OK ] FrankaHardwareInterfaceTest.givenThatTheRobotInterfacesAreSet_whenCallExportState_returnZeroValuesAndCorrectInterfaceNames (108 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.given_that_the_robot_interfaces_are_set_when_call_export_state_interface_robot_model_interface_exists
+[INFO] [1755583202.977330215] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583202.979395849] [service_server]: Service started
+[INFO] [1755583203.080843629] [action_server]: Action server started
+[       OK ] FrankaHardwareInterfaceTest.given_that_the_robot_interfaces_are_set_when_call_export_state_interface_robot_model_interface_exists (106 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.given_that_the_robot_interfaces_are_set_when_call_export_state_interface_robot_state_interface_exists
+[INFO] [1755583203.083743351] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583203.085709370] [service_server]: Service started
+[INFO] [1755583203.187186216] [action_server]: Action server started
+[       OK ] FrankaHardwareInterfaceTest.given_that_the_robot_interfaces_are_set_when_call_export_state_interface_robot_state_interface_exists (107 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.whenWriteCalledWithInifiteCommand_expectError
+[INFO] [1755583203.190763427] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583203.192859123] [service_server]: Service started
+[INFO] [1755583203.294215316] [action_server]: Action server started
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: stopRobot()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: initializeJointPositionInterface()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - returning default value.
+    Function call: getModel()
+          Returns: NULL
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+[       OK ] FrankaHardwareInterfaceTest.whenWriteCalledWithInifiteCommand_expectError (107 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.givenPositionJointCommandInterfaceInitialized_ifWriteCalledWithoutRead_expectWriteOnceNotToBeCalled
+[INFO] [1755583203.297266078] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583203.299625610] [service_server]: Service started
+[INFO] [1755583203.401277290] [action_server]: Action server started
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: stopRobot()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: initializeJointPositionInterface()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+[       OK ] FrankaHardwareInterfaceTest.givenPositionJointCommandInterfaceInitialized_ifWriteCalledWithoutRead_expectWriteOnceNotToBeCalled (107 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.when_on_activate_called_expect_success
+[INFO] [1755583203.404854736] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583203.407764074] [service_server]: Service started
+[INFO] [1755583203.509283024] [action_server]: Action server started
+[INFO] [1755583203.509348730] [FrankaHardwareInterface]: Started
+[       OK ] FrankaHardwareInterfaceTest.when_on_activate_called_expect_success (108 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.when_on_deactivate_called_expect_success
+[INFO] [1755583203.512505426] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583203.514583375] [service_server]: Service started
+[INFO] [1755583203.616289576] [action_server]: Action server started
+[INFO] [1755583203.616338638] [FrankaHardwareInterface]: trying to Stop...
+[INFO] [1755583203.616348150] [FrankaHardwareInterface]: Stopped
+[       OK ] FrankaHardwareInterfaceTest.when_on_deactivate_called_expect_success (106 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_joint_stiffness_service_called_expect_robot_set_joint_stiffness_to_be_called
+[INFO] [1755583203.619153789] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583203.621344342] [service_server]: Service started
+[INFO] [1755583203.723637432] [action_server]: Action server started
+[INFO] [1755583203.725464333] [test_node]: created request
+[       OK ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_joint_stiffness_service_called_expect_robot_set_joint_stiffness_to_be_called (112 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_joint_cartesian_service_called_expect_robot_set_joint_cartesian_to_be_called
+[INFO] [1755583203.730349876] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583203.732422275] [service_server]: Service started
+[INFO] [1755583203.834618550] [action_server]: Action server started
+[INFO] [1755583203.835629378] [test_node]: created request
+[       OK ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_joint_cartesian_service_called_expect_robot_set_joint_cartesian_to_be_called (110 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_load_service_called_expect_robot_set_load_to_be_called
+[INFO] [1755583203.840660377] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583203.843605925] [service_server]: Service started
+[INFO] [1755583203.945146885] [action_server]: Action server started
+[INFO] [1755583203.945903297] [test_node]: created request
+[       OK ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_load_service_called_expect_robot_set_load_to_be_called (110 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_tcp_frame_service_called_expect_robot_set_tcp_frame_to_be_called
+[INFO] [1755583203.950602990] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583203.952836215] [service_server]: Service started
+[INFO] [1755583204.054364248] [action_server]: Action server started
+[INFO] [1755583204.055301849] [test_node]: created request
+[       OK ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_tcp_frame_service_called_expect_robot_set_tcp_frame_to_be_called (109 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_stiffness_frame_service_called_expect_robot_set_stiffness_frame_to_be_called
+[INFO] [1755583204.059363785] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583204.061388306] [service_server]: Service started
+[INFO] [1755583204.162903260] [action_server]: Action server started
+[INFO] [1755583204.164471510] [test_node]: created request
+[       OK ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_stiffness_frame_service_called_expect_robot_set_stiffness_frame_to_be_called (109 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_force_torque_collision_behavior_service_called_expect_same_function_in_robot_class_to_be_called
+[INFO] [1755583204.168748205] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583204.171791560] [service_server]: Service started
+[INFO] [1755583204.273351348] [action_server]: Action server started
+[INFO] [1755583204.274499853] [test_node]: created request
+[       OK ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_force_torque_collision_behavior_service_called_expect_same_function_in_robot_class_to_be_called (110 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_full_collision_behavior_service_called_expect_same_function_in_robot_class_to_be_called
+[INFO] [1755583204.279126096] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583204.281953388] [service_server]: Service started
+[INFO] [1755583204.383695042] [action_server]: Action server started
+[INFO] [1755583204.384521522] [test_node]: created request
+[       OK ] FrankaHardwareInterfaceTest.given_param_service_server_setup_when_set_full_collision_behavior_service_called_expect_same_function_in_robot_class_to_be_called (110 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.set_joint_stiffness_throws_error
+[INFO] [1755583204.388430388] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583204.390509019] [service_server]: Service started
+[INFO] [1755583204.492128097] [action_server]: Action server started
+[INFO] [1755583204.492964933] [test_node]: created request
+[ERROR] [1755583204.493054841] [service_server]: Network exception thrown during parameter setting 
+[       OK ] FrankaHardwareInterfaceTest.set_joint_stiffness_throws_error (108 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.set_cartesian_stiffness_throws_error
+[INFO] [1755583204.497119679] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583204.499140308] [service_server]: Service started
+[INFO] [1755583204.601482138] [action_server]: Action server started
+[INFO] [1755583204.602325339] [test_node]: created request
+[ERROR] [1755583204.602402045] [service_server]: Network exception thrown during parameter setting 
+[       OK ] FrankaHardwareInterfaceTest.set_cartesian_stiffness_throws_error (110 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.set_load_throws_error
+[INFO] [1755583204.606740029] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583204.610543254] [service_server]: Service started
+[INFO] [1755583204.712754261] [action_server]: Action server started
+[INFO] [1755583204.713677255] [test_node]: created request
+[ERROR] [1755583204.713780072] [service_server]: Network exception thrown during parameter setting 
+[       OK ] FrankaHardwareInterfaceTest.set_load_throws_error (111 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.set_EE_frame_throws_error
+[INFO] [1755583204.718011675] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583204.720319208] [service_server]: Service started
+[INFO] [1755583204.821721321] [action_server]: Action server started
+[INFO] [1755583204.823603981] [test_node]: created request
+[ERROR] [1755583204.823691818] [service_server]: Network exception thrown during parameter setting 
+[       OK ] FrankaHardwareInterfaceTest.set_EE_frame_throws_error (111 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.set_K_frame_throws_error
+[INFO] [1755583204.828488398] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583204.830588778] [service_server]: Service started
+[INFO] [1755583204.933298772] [action_server]: Action server started
+[INFO] [1755583204.934405566] [test_node]: created request
+[ERROR] [1755583204.934496639] [service_server]: Network exception thrown during parameter setting 
+[       OK ] FrankaHardwareInterfaceTest.set_K_frame_throws_error (111 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.set_force_torque_collision_behavior_throws_error
+[INFO] [1755583204.939516045] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583204.942318532] [service_server]: Service started
+[INFO] [1755583205.044352648] [action_server]: Action server started
+[INFO] [1755583205.045711182] [test_node]: created request
+[ERROR] [1755583205.045785948] [service_server]: Network exception thrown during parameter setting 
+[       OK ] FrankaHardwareInterfaceTest.set_force_torque_collision_behavior_throws_error (110 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.set_full_collision_behavior_throws_error
+[INFO] [1755583205.050153659] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583205.052721596] [service_server]: Service started
+[INFO] [1755583205.154195440] [action_server]: Action server started
+[INFO] [1755583205.155244112] [test_node]: created request
+[ERROR] [1755583205.155315976] [service_server]: Network exception thrown during parameter setting 
+[       OK ] FrankaHardwareInterfaceTest.set_full_collision_behavior_throws_error (111 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.when_prepare_command_mode_with_mixed_hardware_interfaces_only_claims_own_interfaces
+[INFO] [1755583205.160451844] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583205.162553069] [service_server]: Service started
+[INFO] [1755583205.264163748] [action_server]: Action server started
+[       OK ] FrankaHardwareInterfaceTest.when_prepare_command_mode_with_mixed_hardware_interfaces_only_claims_own_interfaces (108 ms)
+[ RUN      ] FrankaHardwareInterfaceTest.when_prepare_command_mode_with_foreign_interfaces_expect_ignore
+[INFO] [1755583205.269075845] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583205.271157058] [service_server]: Service started
+[INFO] [1755583205.373408070] [action_server]: Action server started
+[       OK ] FrankaHardwareInterfaceTest.when_prepare_command_mode_with_foreign_interfaces_expect_ignore (108 ms)
+[----------] 27 tests from FrankaHardwareInterfaceTest (3059 ms total)
+
+[----------] 21 tests from FrankaHardwareTests/FrankaHardwareInterfaceTest
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_for_stop_effort_interfaces_expect_ok/0
+[INFO] [1755583205.377172796] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583205.379187838] [service_server]: Service started
+[INFO] [1755583205.481243587] [action_server]: Action server started
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_for_stop_effort_interfaces_expect_ok/0 (109 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_for_stop_effort_interfaces_expect_ok/1
+[INFO] [1755583205.485571943] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583205.487645705] [service_server]: Service started
+[INFO] [1755583205.589225921] [action_server]: Action server started
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_for_stop_effort_interfaces_expect_ok/1 (107 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_for_stop_effort_interfaces_expect_ok/2
+[INFO] [1755583205.592412786] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583205.594631999] [service_server]: Service started
+[INFO] [1755583205.695975097] [action_server]: Action server started
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_for_stop_effort_interfaces_expect_ok/2 (106 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_is_called_with_invalid_start_interface_number_expect_throw/0
+[INFO] [1755583205.699104418] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583205.701119594] [service_server]: Service started
+[INFO] [1755583205.803421045] [action_server]: Action server started
+[FATAL] [1755583205.803489073] [FrankaHardwareInterface]: Invalid number of effort interfaces to start. Expected 7, given 1
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_is_called_with_invalid_start_interface_number_expect_throw/0 (108 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_is_called_with_invalid_start_interface_number_expect_throw/1
+[INFO] [1755583205.806702734] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583205.808765402] [service_server]: Service started
+[INFO] [1755583205.911195835] [action_server]: Action server started
+[FATAL] [1755583205.911242164] [FrankaHardwareInterface]: Invalid number of effort interfaces to start. Expected 7, given 1
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_is_called_with_invalid_start_interface_number_expect_throw/1 (108 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_is_called_with_invalid_start_interface_number_expect_throw/2
+[INFO] [1755583205.914430084] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583205.916485995] [service_server]: Service started
+[INFO] [1755583206.018009250] [action_server]: Action server started
+[FATAL] [1755583206.018062334] [FrankaHardwareInterface]: Invalid number of effort interfaces to start. Expected 7, given 1
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_is_called_with_invalid_start_interface_number_expect_throw/2 (107 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_for_start_effort_interfaces_expect_ok/0
+[INFO] [1755583206.021378564] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583206.023439102] [service_server]: Service started
+[INFO] [1755583206.124995755] [action_server]: Action server started
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_for_start_effort_interfaces_expect_ok/0 (107 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_for_start_effort_interfaces_expect_ok/1
+[INFO] [1755583206.128635526] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583206.130639450] [service_server]: Service started
+[INFO] [1755583206.232199424] [action_server]: Action server started
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_for_start_effort_interfaces_expect_ok/1 (107 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_for_start_effort_interfaces_expect_ok/2
+[INFO] [1755583206.235290263] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583206.237361596] [service_server]: Service started
+[INFO] [1755583206.339792274] [action_server]: Action server started
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_for_start_effort_interfaces_expect_ok/2 (109 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_is_called_with_invalid_stop_interface_number_expect_throw/0
+[INFO] [1755583206.344769153] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583206.347313713] [service_server]: Service started
+[INFO] [1755583206.448788451] [action_server]: Action server started
+[FATAL] [1755583206.448828231] [FrankaHardwareInterface]: Invalid number of effort interfaces to start. Expected 7, given 1
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_is_called_with_invalid_stop_interface_number_expect_throw/0 (108 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_is_called_with_invalid_stop_interface_number_expect_throw/1
+[INFO] [1755583206.452343695] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583206.454760715] [service_server]: Service started
+[INFO] [1755583206.556593122] [action_server]: Action server started
+[FATAL] [1755583206.556650536] [FrankaHardwareInterface]: Invalid number of effort interfaces to start. Expected 7, given 1
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_is_called_with_invalid_stop_interface_number_expect_throw/1 (108 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_is_called_with_invalid_stop_interface_number_expect_throw/2
+[INFO] [1755583206.560240093] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583206.562340945] [service_server]: Service started
+[INFO] [1755583206.663688977] [action_server]: Action server started
+[FATAL] [1755583206.663729408] [FrankaHardwareInterface]: Invalid number of effort interfaces to start. Expected 7, given 1
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.when_prepare_command_mode_interface_is_called_with_invalid_stop_interface_number_expect_throw/2 (106 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.whenWriteCalled_expectOk/0
+[INFO] [1755583206.667026008] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583206.670634452] [service_server]: Service started
+[INFO] [1755583206.772100710] [action_server]: Action server started
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: stopRobot()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: initializeJointVelocityInterface()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.whenWriteCalled_expectOk/0 (109 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.whenWriteCalled_expectOk/1
+[INFO] [1755583206.775455573] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583206.778624632] [service_server]: Service started
+[INFO] [1755583206.881181514] [action_server]: Action server started
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: stopRobot()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: initializeTorqueInterface()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.whenWriteCalled_expectOk/1 (109 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.whenWriteCalled_expectOk/2
+[INFO] [1755583206.884504274] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583206.886658798] [service_server]: Service started
+[INFO] [1755583206.988121095] [action_server]: Action server started
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: stopRobot()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: initializeJointPositionInterface()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - returning default value.
+    Function call: getModel()
+          Returns: NULL
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - returning default value.
+    Function call: readOnce()
+          Returns: {"O_T_EE": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "O_T_EE_d": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "F_T_NE": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "NE_T_EE": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "F_T_EE": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "EE_T_K": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "m_ee": 0, "F_x_Cee": [0,0,0], "I_ee": [0,0,0,0,0,0,0,0,0], "m_load": 0, "F_x_Cload": [0,0,0], "I_load": [0,0,0,0,0,0,0,0,0], "m_total": 0, "F_x_Ctotal": [0,0,0], "I_total": [0,0,0,0,0,0,0,0,0], "elbow": [0,0], "elbow_d": [0,0], "elbow_c": [0,0], "delbow_c": [0,0], "ddelbow_c": [0,0], "tau_J": [0,0,0,0,0,0,0], "tau_J_d": [0,0,0,0,0,0,0], "dtau_J": [0,0,0,0,0,0,0], "q": [0,0,0,0,0,0,0], "dq": [0,0,0,0,0,0,0], "q_d": [0,0,0,0,0,0,0], "dq_d": [0,0,0,0,0,0,0], "ddq_d": [0,0,0,0,0,0,0], "joint_contact": [0,0,0,0,0,0,0], "cartesian_contact": [0,0,0,0,0,0], "joint_collision": [0,0,0,0,0,0,0], "cartesian_collision": [0,0,0,0,0,0], "tau_ext_hat_filtered": [0,0,0,0,0,0,0], "O_F_ext_hat_K": [0,0,0,0,0,0], "K_F_ext_hat_K": [0,0,0,0,0,0], "O_dP_EE_d": [0,0,0,0,0,0], "O_ddP_O": [0,0,0], "O_T_EE_c": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], "O_dP_EE_c": [0,0,0,0,0,0], "O_ddP_EE_c": [0,0,0,0,0,0], "theta": [0,0,0,0,0,0,0], "dtheta": [0,0,0,0,0,0,0], "current_errors": [], "last_motion_errors": [], "control_command_success_rate": 0, "robot_mode": "User stopped", "time": 0}
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.whenWriteCalled_expectOk/2 (108 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.given_start_effort_interface_prepared_when_perform_command_mode_switch_called_expect_ok/0
+[INFO] [1755583206.992450804] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583206.994518434] [service_server]: Service started
+[INFO] [1755583207.097048661] [action_server]: Action server started
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: stopRobot()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.given_start_effort_interface_prepared_when_perform_command_mode_switch_called_expect_ok/0 (108 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.given_start_effort_interface_prepared_when_perform_command_mode_switch_called_expect_ok/1
+[INFO] [1755583207.100480227] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583207.102515322] [service_server]: Service started
+[INFO] [1755583207.204905522] [action_server]: Action server started
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: stopRobot()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.given_start_effort_interface_prepared_when_perform_command_mode_switch_called_expect_ok/1 (108 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.given_start_effort_interface_prepared_when_perform_command_mode_switch_called_expect_ok/2
+[INFO] [1755583207.208204801] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583207.210182580] [service_server]: Service started
+[INFO] [1755583207.311591201] [action_server]: Action server started
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: stopRobot()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.given_start_effort_interface_prepared_when_perform_command_mode_switch_called_expect_ok/2 (106 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.given_that_effort_control_started_perform_command_mode_switch_stop_expect_ok/0
+[INFO] [1755583207.314698641] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583207.316703884] [service_server]: Service started
+[INFO] [1755583207.418326214] [action_server]: Action server started
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: initializeJointVelocityInterface()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.given_that_effort_control_started_perform_command_mode_switch_stop_expect_ok/0 (107 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.given_that_effort_control_started_perform_command_mode_switch_stop_expect_ok/1
+[INFO] [1755583207.421322376] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583207.423395501] [service_server]: Service started
+[INFO] [1755583207.524999821] [action_server]: Action server started
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: initializeTorqueInterface()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.given_that_effort_control_started_perform_command_mode_switch_stop_expect_ok/1 (107 ms)
+[ RUN      ] FrankaHardwareTests/FrankaHardwareInterfaceTest.given_that_effort_control_started_perform_command_mode_switch_stop_expect_ok/2
+[INFO] [1755583207.528403111] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583207.531419209] [service_server]: Service started
+[INFO] [1755583207.632760206] [action_server]: Action server started
+
+GMOCK WARNING:
+Uninteresting mock function call - returning directly.
+    Function call: initializeJointPositionInterface()
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/master/googlemock/docs/cook_book.md#knowing-when-to-expect for details.
+[       OK ] FrankaHardwareTests/FrankaHardwareInterfaceTest.given_that_effort_control_started_perform_command_mode_switch_stop_expect_ok/2 (107 ms)
+[----------] 21 tests from FrankaHardwareTests/FrankaHardwareInterfaceTest (2259 ms total)
+
+[----------] 3 tests from FrankaActionServerTestsInstantiation/FrankaActionServerTests
+[ RUN      ] FrankaActionServerTestsInstantiation/FrankaActionServerTests.whenErrorRecoveryActionTriggered_thenErrorRecoveryServiceCallExecuted/0
+[INFO] [1755583207.636194631] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583207.638850084] [service_server]: Service started
+[INFO] [1755583207.741311702] [action_server]: Action server started
+[INFO] [1755583207.743555939] [action_server]: Automatic recovery succeeded
+[       OK ] FrankaActionServerTestsInstantiation/FrankaActionServerTests.whenErrorRecoveryActionTriggered_thenErrorRecoveryServiceCallExecuted/0 (113 ms)
+[ RUN      ] FrankaActionServerTestsInstantiation/FrankaActionServerTests.whenErrorRecoveryActionTriggered_thenErrorRecoveryServiceCallExecuted/1
+[INFO] [1755583207.749209142] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583207.751496939] [service_server]: Service started
+[INFO] [1755583207.853199599] [action_server]: Action server started
+[ERROR] [1755583207.854370300] [action_server]: Command exception thrown during automatic error recovery 
+[       OK ] FrankaActionServerTestsInstantiation/FrankaActionServerTests.whenErrorRecoveryActionTriggered_thenErrorRecoveryServiceCallExecuted/1 (110 ms)
+[ RUN      ] FrankaActionServerTestsInstantiation/FrankaActionServerTests.whenErrorRecoveryActionTriggered_thenErrorRecoveryServiceCallExecuted/2
+[INFO] [1755583207.859867839] [FrankaHardwareInterface]: Parsed Franka ros2_control interface version: 0.1.0
+[INFO] [1755583207.861923911] [service_server]: Service started
+[INFO] [1755583207.963396732] [action_server]: Action server started
+[ERROR] [1755583207.964804237] [action_server]: Network exception thrown automatic error recovery 
+[       OK ] FrankaActionServerTestsInstantiation/FrankaActionServerTests.whenErrorRecoveryActionTriggered_thenErrorRecoveryServiceCallExecuted/2 (110 ms)
+[----------] 3 tests from FrankaActionServerTestsInstantiation/FrankaActionServerTests (334 ms total)
+
+[----------] Global test environment tear-down
+[==========] 51 tests from 3 test suites ran. (5652 ms total)
+[  PASSED  ] 51 tests.
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/pnp/franka_ros2_ws/build/franka_hardware/test_results/franka_hardware/franka_hardware_test.gtest.xml'
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_hardware/test_results/franka_hardware/franka_hardware_test.gtest.xml'

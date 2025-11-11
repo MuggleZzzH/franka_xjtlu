@@ -1,0 +1,59 @@
+[0.010s] Invoking command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/pnp/franka_ros2_ws/src/integration_launch_testing -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pnp/franka_ros2_ws/install/integration_launch_testing
+[0.092s] -- The C compiler identification is GNU 11.4.0
+[0.157s] -- The CXX compiler identification is GNU 11.4.0
+[0.162s] -- Detecting C compiler ABI info
+[0.213s] -- Detecting C compiler ABI info - done
+[0.217s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.217s] -- Detecting C compile features
+[0.218s] -- Detecting C compile features - done
+[0.220s] -- Detecting CXX compiler ABI info
+[0.283s] -- Detecting CXX compiler ABI info - done
+[0.290s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.290s] -- Detecting CXX compile features
+[0.290s] -- Detecting CXX compile features - done
+[0.292s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.395s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.447s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.475s] -- Found ament_cmake_copyright: 0.12.14 (/opt/ros/humble/share/ament_cmake_copyright/cmake)
+[0.476s] -- Found ament_cmake_flake8: 0.12.14 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[0.478s] -- Found ament_cmake_lint_cmake: 0.12.14 (/opt/ros/humble/share/ament_cmake_lint_cmake/cmake)
+[0.480s] -- Found ament_cmake_pep257: 0.12.14 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[0.481s] -- Found ament_cmake_xmllint: 0.12.14 (/opt/ros/humble/share/ament_cmake_xmllint/cmake)
+[0.483s] -- Found launch_testing_ament_cmake: 1.0.10 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)
+[0.485s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.499s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[0.510s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[0.510s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.510s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.510s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.525s] -- Found PythonExtra: .so  
+[0.573s] -- Configuring done
+[0.575s] -- Generating done
+[0.576s] -- Build files have been written to: /home/pnp/franka_ros2_ws/build/integration_launch_testing
+[0.581s] Invoked command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/pnp/franka_ros2_ws/src/integration_launch_testing -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pnp/franka_ros2_ws/install/integration_launch_testing
+[0.581s] Invoking command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/integration_launch_testing -- -j12 -l12
+[0.606s] Invoked command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pnp/franka_ros2_ws/build/integration_launch_testing -- -j12 -l12
+[0.613s] Invoking command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/integration_launch_testing
+[0.618s] -- Install configuration: "Release"
+[0.618s] -- Execute custom install script
+[0.619s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/test/test_franka_gripper_position.py
+[0.626s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/test/test_move_to_start_example_controller.py
+[0.632s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/environment/library_path.sh
+[0.639s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/environment/library_path.dsv
+[0.647s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/ament_index/resource_index/package_run_dependencies/integration_launch_testing
+[0.655s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/ament_index/resource_index/parent_prefix_path/integration_launch_testing
+[0.660s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/environment/ament_prefix_path.sh
+[0.666s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/environment/ament_prefix_path.dsv
+[0.672s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/environment/path.sh
+[0.678s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/environment/path.dsv
+[0.686s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/local_setup.bash
+[0.692s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/local_setup.sh
+[0.697s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/local_setup.zsh
+[0.703s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/local_setup.dsv
+[0.709s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/package.dsv
+[0.715s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/ament_index/resource_index/packages/integration_launch_testing
+[0.722s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/cmake/ament_cmake_export_libraries-extras.cmake
+[0.729s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/cmake/integration_launch_testingConfig.cmake
+[0.736s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/cmake/integration_launch_testingConfig-version.cmake
+[0.744s] -- Symlinking: /home/pnp/franka_ros2_ws/install/integration_launch_testing/share/integration_launch_testing/package.xml
+[0.752s] Invoked command in '/home/pnp/franka_ros2_ws/build/integration_launch_testing' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pnp/franka_ros2_ws/build/integration_launch_testing

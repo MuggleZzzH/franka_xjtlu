@@ -1,0 +1,11 @@
+clang_format 1 0.167296
+copyright 1 0.314151
+cppcheck 1 0.093491
+lint_cmake 1 0.0983807
+flake8 1 0.14222
+pep257 1 0.10777
+xmllint 1 1.09103
+franka_hardware_test 1 5.82886
+franka_hardware_command_interface_test 1 2.41305
+franka_hardware_robot_test 1 0.048308
+---

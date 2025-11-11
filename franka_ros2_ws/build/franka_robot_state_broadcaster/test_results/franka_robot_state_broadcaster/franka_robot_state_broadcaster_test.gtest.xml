@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="6" failures="0" disabled="0" errors="0" time="0.058" timestamp="2025-08-19T14:00:13" name="AllTests">
+  <testsuite name="TestFrankaRobotStateBroadcaster" tests="6" failures="0" disabled="0" errors="0" time="0.058" timestamp="2025-08-19T14:00:13">
+    <testcase name="test_init_return_success" status="run" result="completed" time="0.029" timestamp="2025-08-19T14:00:13" classname="franka_robot_state_broadcaster.TestFrankaRobotStateBroadcaster" />
+    <testcase name="test_configure_return_success" status="run" result="completed" time="0.008" timestamp="2025-08-19T14:00:13" classname="franka_robot_state_broadcaster.TestFrankaRobotStateBroadcaster" />
+    <testcase name="test_activate_return_success" status="run" result="completed" time="0.007" timestamp="2025-08-19T14:00:13" classname="franka_robot_state_broadcaster.TestFrankaRobotStateBroadcaster" />
+    <testcase name="test_deactivate_return_success" status="run" result="completed" time="0.006" timestamp="2025-08-19T14:00:13" classname="franka_robot_state_broadcaster.TestFrankaRobotStateBroadcaster" />
+    <testcase name="test_update_without_franka_state_interface_returns_error" status="run" result="skipped" time="0.004" timestamp="2025-08-19T14:00:13" classname="franka_robot_state_broadcaster.TestFrankaRobotStateBroadcaster" />
+    <testcase name="test_update_with_franka_state_returns_success" status="run" result="skipped" time="0.004" timestamp="2025-08-19T14:00:13" classname="franka_robot_state_broadcaster.TestFrankaRobotStateBroadcaster" />
+  </testsuite>
+</testsuites>

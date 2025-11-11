@@ -1,0 +1,1 @@
+/home/pnp/franka_ros2_ws/build/franka_semantic_components/ament_cmake_environment_hooks/local_setup.bash

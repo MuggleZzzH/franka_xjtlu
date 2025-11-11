@@ -1,0 +1,13 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_semantic_components':
+ - /opt/ros/humble/bin/ament_flake8 --xunit-file /home/pnp/franka_ros2_ws/build/franka_semantic_components/test_results/franka_semantic_components/flake8.xunit.xml
+
+
+0 files checked
+No problems found
+
+Checked files:
+
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_semantic_components/test_results/franka_semantic_components/flake8.xunit.xml'

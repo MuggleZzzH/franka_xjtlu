@@ -1,0 +1,1 @@
+/home/pnp/franka_ros2_ws/build/franka_msgs/rosidl_cmake/srv/SetForceTorqueCollisionBehavior_Request.msg

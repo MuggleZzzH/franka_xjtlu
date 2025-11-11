@@ -1,0 +1,31 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster':
+ - /home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster/franka_robot_state_broadcaster_test --ros-args --params-file /home/pnp/franka_ros2_ws/src/franka_robot_state_broadcaster/test/franka_robot_state_broadcaster_parameters.yaml -- --gtest_output=xml:/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster/test_results/franka_robot_state_broadcaster/franka_robot_state_broadcaster_test.gtest.xml
+
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from TestFrankaRobotStateBroadcaster
+[ RUN      ] TestFrankaRobotStateBroadcaster.test_init_return_success
+[       OK ] TestFrankaRobotStateBroadcaster.test_init_return_success (29 ms)
+[ RUN      ] TestFrankaRobotStateBroadcaster.test_configure_return_success
+[       OK ] TestFrankaRobotStateBroadcaster.test_configure_return_success (8 ms)
+[ RUN      ] TestFrankaRobotStateBroadcaster.test_activate_return_success
+[       OK ] TestFrankaRobotStateBroadcaster.test_activate_return_success (7 ms)
+[ RUN      ] TestFrankaRobotStateBroadcaster.test_deactivate_return_success
+[       OK ] TestFrankaRobotStateBroadcaster.test_deactivate_return_success (6 ms)
+[ RUN      ] TestFrankaRobotStateBroadcaster.test_update_without_franka_state_interface_returns_error
+[  SKIPPED ] TestFrankaRobotStateBroadcaster.test_update_without_franka_state_interface_returns_error (4 ms)
+[ RUN      ] TestFrankaRobotStateBroadcaster.test_update_with_franka_state_returns_success
+[  SKIPPED ] TestFrankaRobotStateBroadcaster.test_update_with_franka_state_returns_success (4 ms)
+[----------] 6 tests from TestFrankaRobotStateBroadcaster (58 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (58 ms total)
+[  PASSED  ] 4 tests.
+[  SKIPPED ] 2 tests, listed below:
+[  SKIPPED ] TestFrankaRobotStateBroadcaster.test_update_without_franka_state_interface_returns_error
+[  SKIPPED ] TestFrankaRobotStateBroadcaster.test_update_with_franka_state_returns_success
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster/test_results/franka_robot_state_broadcaster/franka_robot_state_broadcaster_test.gtest.xml'
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_robot_state_broadcaster/test_results/franka_robot_state_broadcaster/franka_robot_state_broadcaster_test.gtest.xml'

@@ -1,0 +1,8 @@
+clang_format 1 0.140218
+copyright 1 0.146061
+cppcheck 1 0.111184
+lint_cmake 1 0.0931386
+flake8 1 0.169149
+pep257 1 0.124103
+xmllint 1 1.01701
+---

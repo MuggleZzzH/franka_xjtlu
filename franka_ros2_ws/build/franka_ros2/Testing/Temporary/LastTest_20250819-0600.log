@@ -1,0 +1,53 @@
+Start testing: Aug 19 14:00 CST
+----------------------------------------------------------
+1/2 Testing: lint_cmake
+1/2 Test: lint_cmake
+Command: "/usr/bin/python3" "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_ros2/test_results/franka_ros2/lint_cmake.xunit.xml" "--package-name" "franka_ros2" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_ros2/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/humble/bin/ament_lint_cmake" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_ros2/test_results/franka_ros2/lint_cmake.xunit.xml"
+Directory: /home/pnp/franka_ros2_ws/src/franka_ros2
+"lint_cmake" start time: Aug 19 14:00 CST
+Output:
+----------------------------------------------------------
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_ros2':
+ - /opt/ros/humble/bin/ament_lint_cmake --xunit-file /home/pnp/franka_ros2_ws/build/franka_ros2/test_results/franka_ros2/lint_cmake.xunit.xml
+
+No problems found
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_ros2/test_results/franka_ros2/lint_cmake.xunit.xml'
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"lint_cmake" end time: Aug 19 14:00 CST
+"lint_cmake" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: xmllint
+2/2 Test: xmllint
+Command: "/usr/bin/python3" "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/pnp/franka_ros2_ws/build/franka_ros2/test_results/franka_ros2/xmllint.xunit.xml" "--package-name" "franka_ros2" "--output-file" "/home/pnp/franka_ros2_ws/build/franka_ros2/ament_xmllint/xmllint.txt" "--command" "/opt/ros/humble/bin/ament_xmllint" "--xunit-file" "/home/pnp/franka_ros2_ws/build/franka_ros2/test_results/franka_ros2/xmllint.xunit.xml"
+Directory: /home/pnp/franka_ros2_ws/src/franka_ros2
+"xmllint" start time: Aug 19 14:00 CST
+Output:
+----------------------------------------------------------
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_ros2':
+ - /opt/ros/humble/bin/ament_xmllint --xunit-file /home/pnp/franka_ros2_ws/build/franka_ros2/test_results/franka_ros2/xmllint.xunit.xml
+File 'package.xml' is valid
+
+No problems found
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_ros2/test_results/franka_ros2/xmllint.xunit.xml'
+<end of output>
+Test time =   0.76 sec
+----------------------------------------------------------
+Test Passed.
+"xmllint" end time: Aug 19 14:00 CST
+"xmllint" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Aug 19 14:00 CST
+
+lint_cmake =   0.08 sec*proc
+
+linter =   0.84 sec*proc
+
+xmllint =   0.76 sec*proc
+

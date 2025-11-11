@@ -1,0 +1,17 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_description':
+ - /opt/ros/humble/bin/ament_flake8 --xunit-file /home/pnp/franka_ros2_ws/build/franka_description/test_results/franka_description/flake8.xunit.xml
+
+
+4 files checked
+No problems found
+
+Checked files:
+
+* ./scripts/create_urdf.py
+* ./launch/visualize_franka.launch.py
+* ./launch/visualize_franka_duo.launch.py
+* ./test/urdf_tests.py
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_description/test_results/franka_description/flake8.xunit.xml'

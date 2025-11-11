@@ -1,0 +1,9 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_example_controllers':
+ - /opt/ros/humble/bin/ament_lint_cmake --xunit-file /home/pnp/franka_ros2_ws/build/franka_example_controllers/test_results/franka_example_controllers/lint_cmake.xunit.xml CMakeLists.txt
+
+
+No problems found
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_example_controllers/test_results/franka_example_controllers/lint_cmake.xunit.xml'

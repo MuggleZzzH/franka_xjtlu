@@ -1,0 +1,10 @@
+-- run_test.py: invoking following command in '/home/pnp/franka_ros2_ws/src/franka_fr3_moveit_config':
+ - /opt/ros/humble/bin/ament_pep257 --xunit-file /home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/pep257.xunit.xml
+
+checking ./launch/move_group.launch.py
+checking ./launch/moveit.launch.py
+No problems found
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/pnp/franka_ros2_ws/build/franka_fr3_moveit_config/test_results/franka_fr3_moveit_config/pep257.xunit.xml'

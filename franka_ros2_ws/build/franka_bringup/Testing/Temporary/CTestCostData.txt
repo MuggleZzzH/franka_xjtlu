@@ -1,0 +1,6 @@
+copyright 1 0.160139
+flake8 1 0.163578
+lint_cmake 1 0.0806531
+pep257 1 0.113857
+xmllint 1 0.847944
+---

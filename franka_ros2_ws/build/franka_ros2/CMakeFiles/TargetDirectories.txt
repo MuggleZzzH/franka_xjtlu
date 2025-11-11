@@ -1,0 +1,9 @@
+/home/pnp/franka_ros2_ws/build/franka_ros2/CMakeFiles/uninstall.dir
+/home/pnp/franka_ros2_ws/build/franka_ros2/CMakeFiles/franka_ros2_uninstall.dir
+/home/pnp/franka_ros2_ws/build/franka_ros2/CMakeFiles/test.dir
+/home/pnp/franka_ros2_ws/build/franka_ros2/CMakeFiles/edit_cache.dir
+/home/pnp/franka_ros2_ws/build/franka_ros2/CMakeFiles/rebuild_cache.dir
+/home/pnp/franka_ros2_ws/build/franka_ros2/CMakeFiles/list_install_components.dir
+/home/pnp/franka_ros2_ws/build/franka_ros2/CMakeFiles/install.dir
+/home/pnp/franka_ros2_ws/build/franka_ros2/CMakeFiles/install/local.dir
+/home/pnp/franka_ros2_ws/build/franka_ros2/CMakeFiles/install/strip.dir
